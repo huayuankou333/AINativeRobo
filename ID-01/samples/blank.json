@@ -1,0 +1,117 @@
+{
+  "input_level": "A",
+  "geometry_id": "",
+  "required": [
+    "interfaces",
+    "datums",
+    "clearance",
+    "motion",
+    "handling",
+    "access"
+  ],
+  "checks": {
+    "interfaces": {
+      "ok": null,
+      "evidence": ""
+    },
+    "datums": {
+      "ok": null,
+      "evidence": ""
+    },
+    "clearance": {
+      "ok": null,
+      "evidence": ""
+    },
+    "motion": {
+      "ok": null,
+      "evidence": ""
+    },
+    "handling": {
+      "ok": null,
+      "evidence": ""
+    },
+    "access": {
+      "ok": null,
+      "evidence": ""
+    },
+    "process": {
+      "ok": null,
+      "evidence": ""
+    },
+    "fastening": {
+      "ok": null,
+      "evidence": ""
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "",
+      "geometry_id": "",
+      "gray_first": false,
+      "ratings": {
+        "form": {
+          "level": null,
+          "evidence": ""
+        },
+        "features": {
+          "level": null,
+          "evidence": ""
+        },
+        "use": {
+          "level": null,
+          "evidence": ""
+        },
+        "finish": {
+          "level": null,
+          "evidence": ""
+        }
+      }
+    },
+    {
+      "reviewer": "",
+      "geometry_id": "",
+      "gray_first": false,
+      "ratings": {
+        "form": {
+          "level": null,
+          "evidence": ""
+        },
+        "features": {
+          "level": null,
+          "evidence": ""
+        },
+        "use": {
+          "level": null,
+          "evidence": ""
+        },
+        "finish": {
+          "level": null,
+          "evidence": ""
+        }
+      }
+    },
+    {
+      "reviewer": "",
+      "geometry_id": "",
+      "gray_first": false,
+      "ratings": {
+        "form": {
+          "level": null,
+          "evidence": ""
+        },
+        "features": {
+          "level": null,
+          "evidence": ""
+        },
+        "use": {
+          "level": null,
+          "evidence": ""
+        },
+        "finish": {
+          "level": null,
+          "evidence": ""
+        }
+      }
+    }
+  ]
+}

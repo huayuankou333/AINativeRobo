@@ -1,0 +1,51 @@
+{
+  "complete": {
+    "status": "ELIGIBLE_FOR_SYSTEM_TEST",
+    "engineering_8": 8,
+    "appearance_7": 7.0,
+    "levels": {
+      "form": 2,
+      "features": 2,
+      "use": 2,
+      "finish": 2
+    },
+    "C": 15.0
+  },
+  "plain": {
+    "status": "REJECT",
+    "engineering_8": 8,
+    "appearance_7": 3.0,
+    "levels": {
+      "form": 0,
+      "features": 0,
+      "use": 2,
+      "finish": 2
+    },
+    "C": 11.0
+  },
+  "blocked": {
+    "status": "REJECT",
+    "reason": "motion",
+    "C": null
+  },
+  "split": {
+    "status": "PENDING",
+    "reason": "arbitration: form",
+    "C": null
+  },
+  "incomplete": {
+    "status": "PENDING",
+    "reason": "process",
+    "C": null
+  },
+  "fixed": {
+    "status": "SPECIALIST_ONLY",
+    "reason": "fixed shell",
+    "C": null
+  },
+  "different_geometry": {
+    "status": "PENDING",
+    "reason": "inconsistent geometry or review order",
+    "C": null
+  }
+}
