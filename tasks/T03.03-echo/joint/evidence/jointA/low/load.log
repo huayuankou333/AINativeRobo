@@ -1,0 +1,37 @@
+Warning: vport: no DC value, transient time 0 value used
+
+No compatibility mode selected!
+
+
+Circuit: t03a: small signal test from btl differential port at 1.00 vrms, no chip macromodel
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+port                                         0
+loom                                         0
+drv                                          0
+e                                            0
+r                                            0
+l                                            0
+k                                            0
+f                                            0
+m                                            0
+c                                            0
+d                                            0
+hforce#branch                                0
+ve#branch                                    0
+hback#branch                                 0
+vm#branch                                    0
+lm#branch                                    0
+le#branch                                    0
+vport#branch                                 0
+
+ Reference value :  0.00000e+00 Reference value :  1.29804e-01 Reference value :  1.69491e-01 Reference value :  1.95834e-01 Reference value :  2.17167e-01 Reference value :  2.35485e-01 Reference value :  2.68860e-01 Reference value :  3.08460e-01 Reference value :  3.48484e-01 Reference value :  3.87508e-01 Reference value :  4.27612e-01 Reference value :  4.65924e-01 Reference value :  5.04908e-01 Reference value :  5.38127e-01 Reference value :  5.53583e-01 Reference value :  5.67625e-01 Reference value :  5.80667e-01 Reference value :  5.92626e-01 Reference value :  6.04333e-01 Reference value :  6.15565e-01 Reference value :  6.26169e-01
+No. of Data Rows : 116214
+ngspice-36 done

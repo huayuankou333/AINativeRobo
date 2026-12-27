@@ -1,0 +1,18 @@
+T03A: peripherals only, injected 1S voltage at the battery pads
+Vcell cell 0 PWL(0 3.85 40m 3.85 40.1m 3.4 100m 3.4)
+R3 cell sense 100k
+R4 sense 0 100k
+C4 sense 0 100n
+Vrail rail 0 3.3
+R18 rail key 10k
+C15 key 0 10n
+Vctrl ctrl 0 PWL(0 0 5m 0 5.001m 3.3 8m 3.3 8.001m 0 32m 0 32.001m 3.3 53m 3.3 53.001m 0)
+Splay key 0 ctrl 0 swmod
+.model swmod sw(ron=2 roff=1G vt=1.65 vh=0.1)
+.control
+set wr_singlescale
+tran 10u 100m 0 10u
+wrdata io.dat v(key) v(sense)
+quit
+.endc
+.end

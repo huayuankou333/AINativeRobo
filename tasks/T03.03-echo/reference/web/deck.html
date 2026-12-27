@@ -1,0 +1,13 @@
+<aside id="deck">
+<div class="line"><b class="deckTitle">双人共享</b><div id="state" role="status"></div></div>
+<div class="phones"><button id="phoneA">连接手机 A</button><button id="phoneB">连接手机 B</button></div>
+<div id="hint" role="status"></div>
+<div class="song"><div id="art" aria-hidden="true"><svg viewBox="0 0 84 84" width="100%" height="100%"><circle cx="53" cy="29" r="15" fill="#ffdfac"/><path d="M0 46Q15 32 33 44T84 37V84H0" fill="#538d8d"/><path d="M0 46Q20 63 43 53T84 48V84H0" fill="#21555d"/><path d="M0 61Q13 56 37 65T84 53V84H0" fill="#123642"/><path d="M13 73q13-4 33 1t29-3M43 59l12-1M51 62l8-1" stroke="#fff" stroke-opacity=".58" fill="none"/></svg></div>
+<div class="track"><select id="songs" aria-label="选曲"></select><div id="author"></div></div></div>
+<div class="sound"><canvas id="signal" width="640" height="96" aria-label="实时音频输出"></canvas></div>
+<input type="range" id="seek" min="0" max="1000" value="0" aria-label="播放进度"><div class="line times"><time id="elapsed">0:00</time><small>单曲循环</small><time id="length"></time></div>
+<div class="keys"><button id="less" title="减小音量" aria-label="减小音量">−</button><button id="toggle" aria-label="播放" title="播放 / 暂停"></button><button id="more" title="增大音量" aria-label="增大音量">+</button></div>
+<div class="line volume"><label>音量</label><div id="levels" aria-label="音量档位"></div><b id="level"></b></div>
+<div class="switches"><button id="swap">交接手机</button><button id="remote">手机暂停</button><button id="plug">接入 USB-C</button></div>
+<div class="shortcuts">按住 − / + 切歌　·　按住中键 0.8 秒交接</div>
+</aside>

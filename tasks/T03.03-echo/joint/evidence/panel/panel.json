@@ -1,0 +1,123 @@
+{
+  "url": "https://huayuankou333.github.io/AINativeRobo/?v=f7ef041",
+  "site_sha256": "d37826d13ce94bab706419fb8f3eb7ed60806ea6abfb127eb9e2deb8758be638",
+  "browser": "159.0.8154.113",
+  "checkpoints": [
+    {
+      "button": "phoneA",
+      "state": "已连接",
+      "level": "2 / 4",
+      "peak": 0
+    },
+    {
+      "button": "h1",
+      "state": "播放中",
+      "level": "2 / 4",
+      "peak": 1140
+    },
+    {
+      "button": "h2",
+      "state": "播放中",
+      "level": "3 / 4",
+      "peak": 1958
+    },
+    {
+      "button": "h0",
+      "state": "播放中",
+      "level": "2 / 4",
+      "peak": 1948
+    },
+    {
+      "button": "remote",
+      "state": "已暂停",
+      "level": "2 / 4",
+      "peak": 0
+    },
+    {
+      "button": "h1",
+      "state": "播放中",
+      "level": "2 / 4",
+      "peak": 1224
+    },
+    {
+      "button": "h1",
+      "state": "已暂停",
+      "level": "2 / 4",
+      "peak": 0
+    }
+  ],
+  "events": [
+    {
+      "id": "phoneA",
+      "type": "click",
+      "trusted": true,
+      "ms": 20
+    },
+    {
+      "id": "h1",
+      "type": "pointerdown",
+      "trusted": true,
+      "ms": 410
+    },
+    {
+      "id": "h1",
+      "type": "pointerup",
+      "trusted": true,
+      "ms": 487
+    },
+    {
+      "id": "h2",
+      "type": "pointerdown",
+      "trusted": true,
+      "ms": 3955
+    },
+    {
+      "id": "h2",
+      "type": "pointerup",
+      "trusted": true,
+      "ms": 4119
+    },
+    {
+      "id": "h0",
+      "type": "pointerdown",
+      "trusted": true,
+      "ms": 5687
+    },
+    {
+      "id": "h0",
+      "type": "pointerup",
+      "trusted": true,
+      "ms": 5845
+    },
+    {
+      "id": "remote",
+      "type": "click",
+      "trusted": true,
+      "ms": 7399
+    },
+    {
+      "id": "h1",
+      "type": "pointerdown",
+      "trusted": true,
+      "ms": 8673
+    },
+    {
+      "id": "h1",
+      "type": "pointerup",
+      "trusted": true,
+      "ms": 8772
+    },
+    {
+      "id": "h1",
+      "type": "pointerdown",
+      "trusted": true,
+      "ms": 10724
+    },
+    {
+      "id": "h1",
+      "type": "pointerup",
+      "trusted": true,
+      "ms": 10894
+    }
+  ]
+}

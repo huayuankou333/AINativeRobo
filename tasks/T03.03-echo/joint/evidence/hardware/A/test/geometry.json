@@ -1,0 +1,107 @@
+{
+  "solids": 664,
+  "objects": 149,
+  "functional": [
+    "D1",
+    "D2",
+    "KiCad_core",
+    "U2",
+    "U3",
+    "U4",
+    "baffle_tub",
+    "basket",
+    "button1",
+    "button2",
+    "button3",
+    "cell",
+    "cell_pad",
+    "cell_retainer",
+    "cone",
+    "driver_flange",
+    "grommet",
+    "lightpipeD2",
+    "motor",
+    "perforated_face",
+    "radio_pcb",
+    "rear_cover",
+    "switch_SW1",
+    "switch_SW2",
+    "switch_SW3",
+    "usb_bushing",
+    "usb_tongue"
+  ],
+  "key_and_LED_window_intrusion_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "USB_window_intrusion_mm3": 0.0,
+  "grille_sampled": 349,
+  "wires": [
+    {
+      "id": "J3_SP_N",
+      "cut_mm": 89,
+      "min_radius_mm": 4.254908445994785,
+      "margin_3OD_mm": 0.4149084459947847,
+      "step_bounds_delta_mm": 3.680611371237319e-12
+    },
+    {
+      "id": "J3_SP_P",
+      "cut_mm": 89,
+      "min_radius_mm": 4.254908445994785,
+      "margin_3OD_mm": 0.4149084459947847,
+      "step_bounds_delta_mm": 2.8563817977556027e-12
+    },
+    {
+      "id": "J2_BAT",
+      "cut_mm": 50,
+      "min_radius_mm": 4.580148870335841,
+      "margin_3OD_mm": 1.040148870335841,
+      "step_bounds_delta_mm": 4.447997525858227e-12
+    },
+    {
+      "id": "J2_NTC",
+      "cut_mm": 53,
+      "min_radius_mm": 4.938047791936498,
+      "margin_3OD_mm": 1.3980477919364978,
+      "step_bounds_delta_mm": 4.561684363579843e-12
+    },
+    {
+      "id": "J2_GND",
+      "cut_mm": 57,
+      "min_radius_mm": 5.012679931185672,
+      "margin_3OD_mm": 1.472679931185672,
+      "step_bounds_delta_mm": 3.353761712787673e-12
+    },
+    {
+      "id": "J1_RAW5",
+      "cut_mm": 42,
+      "min_radius_mm": 3.430966308665901,
+      "margin_3OD_mm": 0.4909663086659011,
+      "step_bounds_delta_mm": 6.66489086142974e-12
+    },
+    {
+      "id": "J1_CC1",
+      "cut_mm": 41,
+      "min_radius_mm": 3.4256976386802322,
+      "margin_3OD_mm": 0.4856976386802323,
+      "step_bounds_delta_mm": 5.5280224842135794e-12
+    },
+    {
+      "id": "J1_CC2",
+      "cut_mm": 41,
+      "min_radius_mm": 3.412031045655587,
+      "margin_3OD_mm": 0.4720310456555872,
+      "step_bounds_delta_mm": 4.774847184307873e-12
+    },
+    {
+      "id": "J1_GND",
+      "cut_mm": 41,
+      "min_radius_mm": 3.3873969813768183,
+      "margin_3OD_mm": 0.4473969813768184,
+      "step_bounds_delta_mm": 3.950617610826157e-12
+    }
+  ]
+}

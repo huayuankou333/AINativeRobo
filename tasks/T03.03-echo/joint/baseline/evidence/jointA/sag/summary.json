@@ -1,0 +1,70 @@
+{
+  "case": "sag",
+  "pass_diagnostic": true,
+  "checks": {
+    "window440": true,
+    "feedback_trip": true
+  },
+  "windows": [
+    {
+      "ms": [
+        440,
+        500
+      ],
+      "Hz": 0,
+      "Vrms": 2.554513305904426e-33,
+      "Irms": 5.309574450205102e-32,
+      "velocity_rms": 6.537577767820555e-32,
+      "ratio": null,
+      "ok": true
+    }
+  ],
+  "iterations": [
+    {
+      "edges_ms": [
+        284
+      ],
+      "delta_A": 0.13794835635307173,
+      "min_cell_V": 3.53170127,
+      "min_sampled_mV": 3532
+    },
+    {
+      "edges_ms": [
+        284,
+        300
+      ],
+      "delta_A": 0.12793241722793808,
+      "min_cell_V": 3.509754606896,
+      "min_sampled_mV": 3512
+    },
+    {
+      "edges_ms": [
+        284,
+        300
+      ],
+      "delta_A": 1.2441643243099598e-05,
+      "min_cell_V": 3.509547169632,
+      "min_sampled_mV": 3514
+    }
+  ],
+  "peak_mm": 0.16732265513324382,
+  "peak_A": 0.48147735,
+  "peak_V": 1.70379863,
+  "clipped_samples": 0,
+  "settled_after_amp_off_ms": [
+    10
+  ],
+  "cmds": [
+    [
+      253,
+      1
+    ],
+    [
+      300,
+      -1
+    ]
+  ],
+  "sample_count": 24960,
+  "active_ms": 16,
+  "dt_us": 8
+}

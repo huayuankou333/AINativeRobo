@@ -1,0 +1,11 @@
+<div id="panel-proof" class="box">
+<style>
+#panel-proof{scroll-margin:18px;color:#173f43}#panel-proof p{font-size:14px;line-height:1.7;color:#395e5d;margin:10px 0}#panel-proof table{border-collapse:collapse;width:100%;font-size:14px;table-layout:fixed;font-variant-numeric:tabular-nums;margin:15px 0}#panel-proof th,#panel-proof td{text-align:left;padding:9px 14px;border-bottom:1px solid #e1ebe7}#panel-proof th{font-weight:600}#panel-proof thead{background:#eff5f2}#panel-proof small{display:inline-block;font-size:13px;color:#486666;letter-spacing:0;font-family:inherit;margin-left:15px}#panel-proof .diff,#panel-proof .diff small{background:#fff4e9;color:#8f3e17}#panel-proof .fine{font-size:13px;color:#516e6d;margin-bottom:0}#panel-proof .jointAlert{line-height:1.7}#panel-proof a{font-size:14px;color:#135e54}
+@media(max-width:910px){#panel-proof{padding:14px}#panel-proof small{display:block;margin:2px 0 0;font-size:12px}#panel-proof th,#panel-proof td{font-size:12px;padding:8px 3px}#panel-proof p,#panel-proof .jointAlert{font-size:13px}#panel-proof th:first-child{width:25%}#panel-proof .boardHead h2{font-size:18px}}
+</style>
+<div class="boardHead"><div><div class="cap">WEB → SANDBOX　/　补充复验</div><h2>按网页上的顺序操作，音箱会怎么响应？</h2></div><a id="proofCsv" download="T03.03-panel.csv" href="data:text/csv;base64,%%OBS%%">下载 7 步对照 CSV</a></div>
+<p>从线上三维面板记录按下、松开和手机操作，送回远端沙盒跑两遍。两遍只差一条手机暂停通知。表中电流来自扬声器音圈模型，不是网页音量条。</p>
+<table aria-label="线上面板与沙盒逐步对照"><thead><tr><th>面板操作</th><th>网页反馈</th><th>正常通知<small>7 / 7 一致</small></th><th>漏发通知<small>4 / 7 一致</small></th></tr></thead><tbody>%%ROWS%%</tbody></table>
+<div class="jointAlert"><b>从第 5 步开始分歧。</b>手机暂停后，两种情况下都安静了。但漏发通知时，音箱把暂停当成了卡顿。用户按一次想续播，音箱仍然静音；按下一次想暂停，反而开始出声。</div>
+<p class="fine">对照条件：浏览器自动点击，保留各次按键时长。原间隔回放触发求解超时，故将操作间的空等待限制为 225 ms。用 500 Hz 识别音替代网页音乐，核对稳定窗口内的状态、档位、功放和负载输出；不比较真实响应延迟或音质。这是对同一故障的复验，不计入上面 13 组或额外加扣分。</p>
+</div>

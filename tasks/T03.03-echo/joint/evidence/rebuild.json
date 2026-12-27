@@ -1,0 +1,64 @@
+{
+  "trace_hashes": {
+    "control": "b16c506bdab033885c069285ba48b53b066f12c50e82fdd787a244ef39d9c3cd",
+    "remote": "cbce43e31196544d62d252220abde6fabb03625dc7ba07e1c0ddf55787435fb2",
+    "unknown": "831e10d4bec8ca8a7ce4f087ae8a6f3169816611bf3df1fdf2c210901c33ca10",
+    "stall": "f8bd85ec8eb40e02eb51d4e7dcacd65149d780b399c6c8e6718056d8a98602a3",
+    "cancel": "313e092aded06eb5939132eb816e819613c261d7e6e6a0635b598ba5b95d552d",
+    "retry": "ad1f6ecf375c267a6e32825b0ff214805ce2a78d86429ede596293607c8f5a71",
+    "disconnect": "aea3de930a6ed862f28f9b93973b1588106a000f4a43052182b4dbafdce5ce20",
+    "low": "9dabdd6559bb539b289ca07e069300eac42017c937c98ca6338c18bafdbc0fa4",
+    "usb": "5736dbf4fb412c114aafddcf3dff3545c0a116d702e4f05bd2af7229e7cc34c4",
+    "normalusb": "4b13e7b553264b52b95667ce686cc22447900940de53d78a914eaea963e20528",
+    "handoff": "704685f2b493c599326c5a7b68da72d65a989ede3d991256b9ce1237245e101d",
+    "rated": "b1fec1b581bde7fdd92f5df37eabb099b80fb9f621c3a85c95d96532d8920619",
+    "sag": "b69ed024647cb5a550eb992ec3e1dfb5480d8f2872b6a48be810017d2c8f0b8d"
+  },
+  "step_halving": {
+    "sag": {
+      "peak_mm": 4.5742457711328566e-06,
+      "peak_A": 1.5230999999948924e-05,
+      "peak_V": 0.0
+    },
+    "rated": {
+      "peak_mm": 1.2333532425912175e-05,
+      "peak_A": 4.778999999954792e-06,
+      "peak_V": 0.0
+    },
+    "remote": {
+      "peak_mm": 1.237107850403374e-06,
+      "peak_A": 4.0779999999907e-06,
+      "peak_V": 0.0
+    },
+    "retry": {
+      "peak_mm": 1.240295724951046e-06,
+      "peak_A": 4.078999999990174e-06,
+      "peak_V": 0.0
+    },
+    "control": {
+      "peak_mm": 1.5737474029151044e-06,
+      "peak_A": 1.1406000000019345e-05,
+      "peak_V": 0.0
+    }
+  },
+  "repeat_cxx": [
+    "control",
+    "remote",
+    "unknown",
+    "stall",
+    "cancel",
+    "retry",
+    "disconnect",
+    "low",
+    "usb",
+    "normalusb",
+    "handoff",
+    "rated",
+    "sag"
+  ],
+  "wire_negative": {
+    "port_Vrms": 0.3284274324683138,
+    "open_current_Arms": 3.2842743125006703e-10,
+    "normal_Arms": 0.08725262162456664
+  }
+}

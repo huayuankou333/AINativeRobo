@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-26T15:42:17+0800",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.9",
+    "schematic_parity": [],
+    "source": "open.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "项目之间的连接缺失",
+            "items": [
+                {
+                    "description": "走线 [/SP_P] (F.Cu), 长度: 0.7071 mm",
+                    "pos": {
+                        "x": 57.8,
+                        "y": 5.5
+                    },
+                    "uuid": "a9db7042-4d66-481e-a7b5-009ebaa356d7"
+                },
+                {
+                    "description": "F.Cu 上 U2 的焊盘 9 [/SP_P]",
+                    "pos": {
+                        "x": 57.8,
+                        "y": 12.59
+                    },
+                    "uuid": "d0e72951-e490-461e-9a04-cfbd2c2a6cfc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}

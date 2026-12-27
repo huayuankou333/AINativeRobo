@@ -1,0 +1,12 @@
+Warning: vport: has no value, DC 0 assumed
+
+No compatibility mode selected!
+
+
+Circuit: t03a: small signal test from btl differential port at 1.00 vrms, no chip macromodel
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+No. of Data Rows : 971
+ngspice-36 done

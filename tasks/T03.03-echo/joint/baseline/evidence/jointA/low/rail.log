@@ -1,0 +1,38 @@
+Warning: iload: no DC value, transient time 0 value used
+Warning: vctrl2: no DC value, transient time 0 value used
+Warning: vctrl1: no DC value, transient time 0 value used
+Warning: vctrl0: no DC value, transient time 0 value used
+Warning: vcell: no DC value, transient time 0 value used
+
+No compatibility mode selected!
+
+
+Circuit: Echo: key contacts and cell impedance at the board, PG_N external stimulus
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+ocv                                        3.9
+cell                                    3.8817
+sense                                  1.94085
+rail                                       3.3
+k0                                     3.29997
+c0                                           0
+k1                                     3.29997
+c1                                           0
+k2                                     3.29997
+c2                                           0
+vctrl2#branch                                0
+vctrl1#branch                                0
+vctrl0#branch                                0
+v33#branch                         -9.8999e-09
+vcell#branch                         -0.115019
+
+
+No. of Data Rows : 15522
+ngspice-36 done

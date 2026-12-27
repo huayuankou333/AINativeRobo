@@ -1,0 +1,62 @@
+{
+  "scenarios": [
+    [
+      "sag",
+      "300 ms\n低电保护\nADC 3.514 V\n功放 关闭\n音圈 73.1 mA\n位移峰值 0.105 mm"
+    ],
+    [
+      "unknown",
+      "400 ms\n已暂停\nADC 3.882 V\n功放 关闭\n音圈 0.0 mA\n位移峰值 0.000 mm"
+    ],
+    [
+      "remote",
+      "384 ms\n播放\nADC 3.882 V\n功放 开启\n音圈 68.2 mA\n位移峰值 0.027 mm"
+    ],
+    [
+      "retry",
+      "2150 ms\n超时\nADC 3.882 V\n功放 关闭\n音圈 0.0 mA\n位移峰值 0.000 mm"
+    ],
+    [
+      "control",
+      "295 ms\n播放\nADC 3.878 V\n功放 开启\n音圈 149.1 mA\n位移峰值 0.024 mm"
+    ],
+    [
+      "handoff",
+      "1520 ms\n播放\nADC 3.880 V\n功放 开启\n音圈 76.1 mA\n位移峰值 0.006 mm"
+    ],
+    [
+      "disconnect",
+      "1464 ms\n播放\nADC 3.882 V\n功放 开启\n音圈 68.2 mA\n位移峰值 0.027 mm"
+    ],
+    [
+      "stall",
+      "321 ms\n播放\nADC 3.882 V\n功放 开启\n音圈 68.2 mA\n位移峰值 0.027 mm"
+    ],
+    [
+      "cancel",
+      "410 ms\n已暂停\nADC 3.882 V\n功放 关闭\n音圈 0.0 mA\n位移峰值 0.000 mm"
+    ],
+    [
+      "low",
+      "240 ms\n低电保护\nADC 3.442 V\n功放 关闭\n音圈 19.9 mA\n位移峰值 0.029 mm"
+    ],
+    [
+      "usb",
+      "600 ms\n低电保护\nADC 3.398 V\n功放 关闭\n音圈 19.9 mA\n位移峰值 0.029 mm"
+    ],
+    [
+      "normalusb",
+      "230 ms\n播放\nADC 3.882 V\n功放 开启\n音圈 87.3 mA\n位移峰值 0.014 mm"
+    ],
+    [
+      "rated",
+      "350 ms\n播放\nADC 3.866 V\n功放 开启\n音圈 342.8 mA\n位移峰值 0.225 mm"
+    ]
+  ],
+  "csv": {
+    "#scoreCsv": 81,
+    "#traceCsv": 521,
+    "#proofCsv": 8
+  },
+  "errors": []
+}

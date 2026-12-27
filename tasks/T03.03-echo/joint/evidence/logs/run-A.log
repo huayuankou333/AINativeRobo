@@ -1,0 +1,14 @@
+A unknown 8 False {'window140': True, 'window260': True, 'window400': False} edge [124, 230] iterations 2
+A cancel 8 True {'window140': True, 'window270': True, 'window440': True} edge [124, 230] iterations 2
+A remote 8 True {'window140': True, 'window260': True, 'window400': True} edge [124, 230, 384] iterations 2
+A stall 8 True {'window140': True, 'window265': True, 'window360': True} edge [124, 230, 321] iterations 2
+A retry 8 True {'window180': True, 'window2120': True, 'window2370': True, 'timeout': True} edge [2334] iterations 2
+A control 8 True {'window140': True, 'window270': True, 'window390': True, 'window530': True, 'one_play': True, 'louder': True, 'back': True} edge [124, 493] iterations 2
+A low 8 True {'window140': True, 'window300': True, 'window410': True, 'window550': True} edge [124, 240, 534] iterations 2
+A usb 8 True {'window140': True, 'window270': True, 'window340': True, 'window490': True, 'window650': True} edge [124, 240, 454, 600] iterations 2
+A rated 8 True {'four_tones': True, 'full_scale': True} edge [284] iterations 3
+A disconnect 8 True {'window140': True, 'window270': True, 'window1300': True, 'window1510': True} edge [124, 230, 1464] iterations 2
+A sag 8 True {'window440': True, 'feedback_trip': True} edge [284, 300] iterations 3
+A normalusb 8 True {'window140': True, 'window250': True, 'window400': True, 'continuous': True} edge [124] iterations 2
+A handoff 8 True {'window140': True, 'window360': True, 'window1390': True, 'window1510': True, 'old_rejected': True} edge [124, 323, 1494] iterations 2
+{'note': '160 ms capture with software SDK substitutes. Full-scale sines, maximum user volume, not a music profile. 27 linear load/gain corners. Constant mean power; not lab results. USB budget ignores taper, source and thermal derating.', 'nominal': {'gain_delta_dB': 0, 'Re_delta': 0, 'Cms_delta': 0, 'port_Vrms': 1.2047735649570261, 'port_W': 0.2682850268517167, 'dB120': 73.00221397294722, 'mid_mean_dB': 74.84477328155064, 'ripple_dB': 2.3703209417359687, 'xpeak_mm': 0.9011519133639514}, 'max_excursion_mm': 1.0593840651713846, 'min_dB120': 72.28927047054069, 'min_mid_mean_dB': 73.6731475841383, 'max_ripple_dB': 2.9099450415533283, 'battery': [{'case': 'nom', 'load': 'nominal', 'hours': 13.386, 'meets_6h_estimate': True, 'usb_net_A_approx': 0.3133}, {'case': 'nom', 'load': 'max_power', 'hours': 12.257, 'meets_6h_estimate': True, 'usb_net_A_approx': 0.2979}, {'case': 'aged', 'load': 'nominal', 'hours': 9.289, 'meets_6h_estimate': True, 'usb_net_A_approx': 0.2738}, {'case': 'aged', 'load': 'max_power', 'hours': 8.575, 'meets_6h_estimate': True, 'usb_net_A_approx': 0.2575}, {'case': 'stress', 'load': 'nominal', 'hours': 7.008, 'meets_6h_estimate': True, 'usb_net_A_approx': 0.2137}, {'case': 'stress', 'load': 'max_power', 'hours': 6.478, 'meets_6h_estimate': True, 'usb_net_A_approx': 0.1963}]}

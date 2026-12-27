@@ -1,0 +1,10 @@
+board,net,far_end,outside_diameter_mm,path_mm,cut_allowance_included_mm,min_radius_mm
+J3.1,SP_N,driver.-,1.28,73.288,89,4.27
+J3.2,SP_P,driver.+,1.28,73.288,89,4.27
+J2.1,BAT,pack.+,1.18,34.758,50,4.59
+J2.2,NTC,pack.T,1.18,37.852,53,5.0
+J2.3,GND,pack.-,1.18,41.128,57,5.09
+J1.1,RAW5,panel.VBUS,0.98,26.11,42,3.43
+J1.2,CC1,panel.CC1,0.98,25.741,41,3.43
+J1.3,CC2,panel.CC2,0.98,25.395,41,3.42
+J1.4,GND,panel.GND,0.98,25.074,41,3.39

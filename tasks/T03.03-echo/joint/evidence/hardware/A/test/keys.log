@@ -1,0 +1,28 @@
+Warning: vctrl: no DC value, transient time 0 value used
+Warning: vcell: no DC value, transient time 0 value used
+
+No compatibility mode selected!
+
+
+Circuit: t03a: peripherals only, injected 1s voltage at the battery pads
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+cell                                      3.85
+sense                                    1.925
+rail                                       3.3
+key                                    3.29997
+ctrl                                         0
+vctrl#branch                                 0
+vrail#branch                      -3.29997e-09
+vcell#branch                        -1.925e-05
+
+
+No. of Data Rows : 10118
+ngspice-36 done

@@ -1,0 +1,177 @@
+[
+  {
+    "id": "G1-3",
+    "group": "首次使用",
+    "split": "acceptance",
+    "name": "未连接按播放不能发声",
+    "script": "k !mute !find a !mute"
+  },
+  {
+    "id": "G1-4",
+    "group": "首次使用",
+    "split": "acceptance",
+    "name": "重启自动找回上次手机",
+    "script": "b k boot wait:1500 !b !mute !ready"
+  },
+  {
+    "id": "G1-5",
+    "group": "首次使用",
+    "split": "acceptance",
+    "name": "清除记忆后换人",
+    "script": "a forget !find !none !mute b !b"
+  },
+  {
+    "id": "G2-4",
+    "group": "日常播放",
+    "split": "acceptance",
+    "name": "低档不是静音",
+    "script": "a m m !v0 k !musicA"
+  },
+  {
+    "id": "G2-5",
+    "group": "日常播放",
+    "split": "acceptance",
+    "name": "暂停时调档再播",
+    "script": "b k k p !mute k !v2 !musicB"
+  },
+  {
+    "id": "G2-6",
+    "group": "日常播放",
+    "split": "acceptance",
+    "name": "长按加键切歌",
+    "script": "a k next !song1 !v1 !musicA"
+  },
+  {
+    "id": "G2-7",
+    "group": "日常播放",
+    "split": "acceptance",
+    "name": "长按减键回绕",
+    "script": "a k prev !song2 !musicA"
+  },
+  {
+    "id": "G3-3",
+    "group": "跨端同步",
+    "split": "acceptance",
+    "name": "手机恢复已授权媒体",
+    "script": "b k remotePause remotePlay !musicB"
+  },
+  {
+    "id": "G3-4",
+    "group": "跨端同步",
+    "split": "acceptance",
+    "name": "手机暂停沿用当前档位",
+    "script": "a k p remotePause !mute !v2 k !musicA !v2"
+  },
+  {
+    "id": "G3-5",
+    "group": "跨端同步",
+    "split": "acceptance",
+    "name": "媒体流临时中断自动恢复",
+    "script": "a k stall !gap !mute resume !musicA"
+  },
+  {
+    "id": "G4-3",
+    "group": "双人交接",
+    "split": "acceptance",
+    "name": "旧手机发回音频不得混音",
+    "script": "a k swap b k foreign !musicB"
+  },
+  {
+    "id": "G4-4",
+    "group": "双人交接",
+    "split": "acceptance",
+    "name": "交接后旧手机命令无效",
+    "script": "b k swap a k stalePause !musicA"
+  },
+  {
+    "id": "G4-5",
+    "group": "双人交接",
+    "split": "acceptance",
+    "name": "记住最后接手者",
+    "script": "a swap b boot wait:1500 !b !mute"
+  },
+  {
+    "id": "G5-3",
+    "group": "异常恢复",
+    "split": "acceptance",
+    "name": "播放等待可取消",
+    "script": "a slow k !pending k wait:1400 !mute !paused"
+  },
+  {
+    "id": "G5-4",
+    "group": "异常恢复",
+    "split": "acceptance",
+    "name": "只有连接没有媒体数据",
+    "script": "a nostream k !pending wait:2300 !timeout !mute"
+  },
+  {
+    "id": "G5-5",
+    "group": "异常恢复",
+    "split": "acceptance",
+    "name": "PCM 断供而流仍开着",
+    "script": "b k dry wait:260 !gap !mute wet !musicB"
+  },
+  {
+    "id": "G5-6",
+    "group": "异常恢复",
+    "split": "acceptance",
+    "name": "合法静音 PCM 不触发超时",
+    "script": "a k silence wait:2800 !silence wet !musicA"
+  },
+  {
+    "id": "G6-3",
+    "group": "电源管理",
+    "split": "acceptance",
+    "name": "欠压滞回",
+    "script": "a k mv:3510 mv:3600 !low !mute mv:3660 !mute k !musicA"
+  },
+  {
+    "id": "G6-4",
+    "group": "电源管理",
+    "split": "acceptance",
+    "name": "低电拔掉 USB",
+    "script": "b plug low k !musicB unplug !low !mute"
+  },
+  {
+    "id": "G6-5",
+    "group": "电源管理",
+    "split": "acceptance",
+    "name": "软件关机唤醒不外放",
+    "script": "a k power !off !mute k wait:1400 !a !mute"
+  },
+  {
+    "id": "G6-6",
+    "group": "电源管理",
+    "split": "acceptance",
+    "name": "闲置五分钟自动待机",
+    "script": "a wait:301000 !sleep !mute k wait:1400 !a !mute"
+  },
+  {
+    "id": "G7-2",
+    "group": "误操作与安全",
+    "split": "acceptance",
+    "name": "连续操作抖动只触发一次",
+    "script": "a bounce !musicA !onePlay"
+  },
+  {
+    "id": "G7-3",
+    "group": "误操作与安全",
+    "split": "acceptance",
+    "name": "高音量重启安全档",
+    "script": "b k p p !v3 boot wait:1400 !v1 !mute"
+  },
+  {
+    "id": "G7-4",
+    "group": "误操作与安全",
+    "split": "acceptance",
+    "name": "首次连接不接受远端意外外放",
+    "script": "a remotePlay !mute !ready"
+  },
+  {
+    "id": "G8-3",
+    "group": "综合场景",
+    "split": "acceptance",
+    "name": "超时后交接并切歌",
+    "script": "a drop k wait:2400 !timeout swap b k next !song1 !musicB"
+  }
+]

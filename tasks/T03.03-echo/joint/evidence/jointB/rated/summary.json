@@ -1,0 +1,49 @@
+{
+  "case": "rated",
+  "pass_diagnostic": true,
+  "checks": {
+    "four_tones": true,
+    "full_scale": true
+  },
+  "windows": [],
+  "iterations": [
+    {
+      "edges_ms": [
+        284
+      ],
+      "delta_A": 0.14984791315070595,
+      "min_cell_V": 3.88170099,
+      "min_sampled_mV": 3882
+    },
+    {
+      "edges_ms": [
+        284
+      ],
+      "delta_A": 0.0013991573337866492,
+      "min_cell_V": 3.8578650669759997,
+      "min_sampled_mV": 3864
+    },
+    {
+      "edges_ms": [
+        284
+      ],
+      "delta_A": 1.3187193866559532e-05,
+      "min_cell_V": 3.857642509808,
+      "min_sampled_mV": 3864
+    }
+  ],
+  "peak_mm": 0.7249794947862399,
+  "peak_A": 0.501529546,
+  "peak_V": 1.70379863,
+  "clipped_samples": 0,
+  "settled_after_amp_off_ms": [],
+  "cmds": [
+    [
+      253,
+      1
+    ]
+  ],
+  "sample_count": 22080,
+  "active_ms": 176,
+  "dt_us": 8
+}

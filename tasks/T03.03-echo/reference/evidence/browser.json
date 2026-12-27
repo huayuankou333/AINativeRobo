@@ -1,0 +1,366 @@
+{
+  "chrome": "159.0.8154.113",
+  "checks": [
+    {
+      "action": "pair A",
+      "state": "已连接",
+      "output": {
+        "peak": 0,
+        "count": 3
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "SW2",
+      "state": "播放中",
+      "output": {
+        "peak": 0.04486083984375,
+        "count": 161
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "B rejected",
+      "state": "播放中",
+      "output": {
+        "peak": 0.05517578125,
+        "count": 497
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "remote pause",
+      "state": "已暂停",
+      "output": {
+        "peak": 0,
+        "count": 568
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "remote resume",
+      "state": "播放中",
+      "output": {
+        "peak": 0.02197265625,
+        "count": 635
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "remote pause again",
+      "state": "已暂停",
+      "output": {
+        "peak": 0,
+        "count": 680
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "SW2 resume",
+      "state": "播放中",
+      "output": {
+        "peak": 0.052398681640625,
+        "count": 775
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "stall",
+      "state": "音频中断",
+      "output": {
+        "peak": 0,
+        "count": 870
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "resume",
+      "state": "播放中",
+      "output": {
+        "peak": 0.030975341796875,
+        "count": 923
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "local pause",
+      "state": "已暂停",
+      "output": {
+        "peak": 0,
+        "count": 1027
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "local pause blocks remote",
+      "state": "已暂停",
+      "output": {
+        "peak": 0,
+        "count": 1063
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "drop",
+      "state": "请求超时",
+      "output": {
+        "peak": 0,
+        "count": 1216
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "retry",
+      "state": "播放中",
+      "output": {
+        "peak": 0.058685302734375,
+        "count": 1333
+      },
+      "pins": "来源 A　会话 1　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "handoff",
+      "state": "等待交接",
+      "output": {
+        "peak": 0,
+        "count": 1391
+      },
+      "pins": "来源 —　会话 2　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "A blocked",
+      "state": "等待交接",
+      "output": {
+        "peak": 0,
+        "count": 1460
+      },
+      "pins": "来源 —　会话 2　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "B accepted",
+      "state": "已连接",
+      "output": {
+        "peak": 0,
+        "count": 1515
+      },
+      "pins": "来源 B　会话 3　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "play B",
+      "state": "播放中",
+      "output": {
+        "peak": 0.03912353515625,
+        "count": 1686
+      },
+      "pins": "来源 B　会话 3　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "low",
+      "state": "低电保护",
+      "output": {
+        "peak": 0,
+        "count": 1741
+      },
+      "pins": "来源 B　会话 3　USB 0　VBAT 3.44 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "USB",
+      "state": "已暂停",
+      "output": {
+        "peak": 0,
+        "count": 1792
+      },
+      "pins": "来源 B　会话 3　USB 1　VBAT 3.44 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "manual restart",
+      "state": "播放中",
+      "output": {
+        "peak": 0.028472900390625,
+        "count": 1858
+      },
+      "pins": "来源 B　会话 3　USB 1　VBAT 3.44 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "unplug",
+      "state": "低电保护",
+      "output": {
+        "peak": 0,
+        "count": 1877
+      },
+      "pins": "来源 B　会话 3　USB 0　VBAT 3.44 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "recharge",
+      "state": "已暂停",
+      "output": {
+        "peak": 0,
+        "count": 1945
+      },
+      "pins": "来源 B　会话 3　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "memory",
+      "state": "已连接",
+      "output": {
+        "peak": 0,
+        "count": 2053
+      },
+      "pins": "来源 B　会话 1　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "idle",
+      "state": "待机",
+      "output": {
+        "peak": 0,
+        "count": 2082
+      },
+      "pins": "来源 —　会话 2　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "wake",
+      "state": "已连接",
+      "output": {
+        "peak": 0,
+        "count": 2174
+      },
+      "pins": "来源 B　会话 3　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "play",
+      "state": "播放中",
+      "output": {
+        "peak": 0.084442138671875,
+        "count": 2234
+      },
+      "pins": "来源 B　会话 3　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "track:2",
+      "state": "播放中",
+      "output": {
+        "peak": 0.066619873046875,
+        "count": 2345
+      },
+      "pins": "来源 B　会话 3　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "track:1",
+      "state": "播放中",
+      "output": {
+        "peak": 0.08282470703125,
+        "count": 2358
+      },
+      "pins": "来源 B　会话 3　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "track:0",
+      "state": "播放中",
+      "output": {
+        "peak": 0.0552978515625,
+        "count": 2409
+      },
+      "pins": "来源 B　会话 3　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "long plus",
+      "state": "播放中",
+      "output": {
+        "peak": 0.0430908203125,
+        "count": 2511
+      },
+      "pins": "来源 B　会话 3　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "hold SW2",
+      "state": "等待交接",
+      "output": {
+        "peak": 0,
+        "count": 2625
+      },
+      "pins": "来源 —　会话 4　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "A again",
+      "state": "已连接",
+      "output": {
+        "peak": 0,
+        "count": 2681
+      },
+      "pins": "来源 A　会话 5　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "replay",
+      "state": "播放中",
+      "output": {
+        "peak": 0.048095703125,
+        "count": 2754
+      },
+      "pins": "来源 A　会话 5　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    },
+    {
+      "action": "mini pause",
+      "state": "已暂停",
+      "output": {
+        "peak": 0,
+        "count": 2890
+      },
+      "pins": "来源 A　会话 5　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "clear",
+      "state": "待连接",
+      "output": {
+        "peak": 0,
+        "count": 3210
+      },
+      "pins": "来源 —　会话 6　USB 0　VBAT 3.90 V　AMP_EN 0",
+      "level": "2 / 4"
+    },
+    {
+      "action": "mobile",
+      "state": "播放中",
+      "output": {
+        "peak": 0.07672119140625,
+        "count": 3451
+      },
+      "pins": "来源 B　会话 7　USB 0　VBAT 3.90 V　AMP_EN 1",
+      "level": "2 / 4"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,530 @@
+{
+  "no_pause": {
+    "sha256": "f5932177719f4f5f7400b9b513acde9d8024fa7b4455ae5265f5038a24847e78",
+    "failures": {
+      "G3-1": [
+        "744:musicA"
+      ],
+      "G3-4": [
+        "966:musicA"
+      ]
+    }
+  },
+  "no_timeout": {
+    "sha256": "b72f7d8f16b54a8607d64cdea6d4104b44cd4257037a0303a631e3f7f305fa0d",
+    "failures": {
+      "G5-1": [
+        "2722:timeout",
+        "2944:musicA"
+      ],
+      "G5-4": [
+        "2822:timeout"
+      ],
+      "G8-3": [
+        "2922:timeout"
+      ],
+      "G5-7": [
+        "3522:timeout",
+        "3522:mute",
+        "3744:musicA"
+      ]
+    }
+  },
+  "wrong_phone": {
+    "sha256": "51c85af169168aee564a71aee6c54a78721e1b261ad52eda242e3891afbad362",
+    "failures": {
+      "G1-2": [
+        "314:foreign_pcm"
+      ],
+      "G2-1": [
+        "314:foreign_pcm"
+      ],
+      "G2-2": [
+        "314:foreign_pcm"
+      ],
+      "G2-3": [
+        "1202:foreign_pcm"
+      ],
+      "G3-1": [
+        "314:foreign_pcm"
+      ],
+      "G3-2": [
+        "314:foreign_pcm"
+      ],
+      "G4-1": [
+        "314:foreign_pcm"
+      ],
+      "G4-2": [
+        "314:foreign_pcm"
+      ],
+      "G5-1": [
+        "2886:foreign_pcm"
+      ],
+      "G5-2": [
+        "314:foreign_pcm"
+      ],
+      "G6-1": [
+        "314:foreign_pcm"
+      ],
+      "G6-2": [
+        "314:foreign_pcm"
+      ],
+      "G8-1": [
+        "314:foreign_pcm"
+      ],
+      "G1-4": [
+        "314:foreign_pcm"
+      ],
+      "G2-4": [
+        "758:foreign_pcm"
+      ],
+      "G2-5": [
+        "314:foreign_pcm"
+      ],
+      "G2-6": [
+        "314:foreign_pcm"
+      ],
+      "G2-7": [
+        "314:foreign_pcm"
+      ],
+      "G3-3": [
+        "314:foreign_pcm"
+      ],
+      "G3-4": [
+        "314:foreign_pcm"
+      ],
+      "G3-5": [
+        "314:foreign_pcm"
+      ],
+      "G4-3": [
+        "314:foreign_pcm",
+        "1864:foreign"
+      ],
+      "G4-4": [
+        "314:foreign_pcm"
+      ],
+      "G5-5": [
+        "314:foreign_pcm"
+      ],
+      "G5-6": [
+        "314:foreign_pcm"
+      ],
+      "G6-3": [
+        "314:foreign_pcm"
+      ],
+      "G6-4": [
+        "614:foreign_pcm"
+      ],
+      "G6-5": [
+        "314:foreign_pcm"
+      ],
+      "G7-2": [
+        "339:foreign_pcm"
+      ],
+      "G7-3": [
+        "314:foreign_pcm"
+      ],
+      "G8-3": [
+        "4356:foreign_pcm"
+      ],
+      "G2-8": [
+        "314:foreign_pcm"
+      ],
+      "G3-6": [
+        "314:foreign_pcm"
+      ],
+      "G4-6": [
+        "314:foreign_pcm"
+      ],
+      "G5-7": [
+        "3686:foreign_pcm"
+      ],
+      "G5-8": [
+        "314:foreign_pcm"
+      ],
+      "G6-7": [
+        "314:foreign_pcm"
+      ],
+      "G7-5": [
+        "914:foreign_pcm"
+      ],
+      "G8-2": [
+        "314:foreign_pcm"
+      ],
+      "G8-4": [
+        "1956:foreign_pcm",
+        "3614:foreign"
+      ],
+      "G8-5": [
+        "314:foreign_pcm"
+      ]
+    }
+  },
+  "old_audio": {
+    "sha256": "3f1ccfbf1d8d389bd0d606b79c827e21dd18ca85811564a8787a8879052bf129",
+    "failures": {
+      "G1-2": [
+        "314:old_epoch"
+      ],
+      "G2-1": [
+        "314:old_epoch"
+      ],
+      "G2-2": [
+        "314:old_epoch"
+      ],
+      "G2-3": [
+        "1202:old_epoch"
+      ],
+      "G3-1": [
+        "314:old_epoch"
+      ],
+      "G3-2": [
+        "314:old_epoch"
+      ],
+      "G4-1": [
+        "314:old_epoch"
+      ],
+      "G4-2": [
+        "314:old_epoch"
+      ],
+      "G5-1": [
+        "2886:old_epoch"
+      ],
+      "G5-2": [
+        "314:old_epoch"
+      ],
+      "G6-1": [
+        "314:old_epoch"
+      ],
+      "G6-2": [
+        "314:old_epoch"
+      ],
+      "G8-1": [
+        "314:old_epoch"
+      ],
+      "G1-4": [
+        "314:old_epoch"
+      ],
+      "G2-4": [
+        "758:old_epoch"
+      ],
+      "G2-5": [
+        "314:old_epoch"
+      ],
+      "G2-6": [
+        "314:old_epoch"
+      ],
+      "G2-7": [
+        "314:old_epoch"
+      ],
+      "G3-3": [
+        "314:old_epoch"
+      ],
+      "G3-4": [
+        "314:old_epoch"
+      ],
+      "G3-5": [
+        "314:old_epoch"
+      ],
+      "G4-3": [
+        "314:old_epoch"
+      ],
+      "G4-4": [
+        "314:old_epoch"
+      ],
+      "G5-5": [
+        "314:old_epoch"
+      ],
+      "G5-6": [
+        "314:old_epoch"
+      ],
+      "G6-3": [
+        "314:old_epoch"
+      ],
+      "G6-4": [
+        "614:old_epoch"
+      ],
+      "G6-5": [
+        "314:old_epoch"
+      ],
+      "G7-2": [
+        "339:old_epoch"
+      ],
+      "G7-3": [
+        "314:old_epoch"
+      ],
+      "G8-3": [
+        "4356:old_epoch"
+      ],
+      "G2-8": [
+        "314:old_epoch"
+      ],
+      "G3-6": [
+        "314:old_epoch"
+      ],
+      "G4-6": [
+        "314:old_epoch"
+      ],
+      "G5-7": [
+        "3686:old_epoch"
+      ],
+      "G5-8": [
+        "314:old_epoch",
+        "2144:oldFrame"
+      ],
+      "G6-7": [
+        "314:old_epoch"
+      ],
+      "G7-5": [
+        "914:old_epoch"
+      ],
+      "G8-2": [
+        "314:old_epoch"
+      ],
+      "G8-4": [
+        "1956:old_epoch"
+      ],
+      "G8-5": [
+        "314:old_epoch"
+      ]
+    }
+  },
+  "low_unprotected": {
+    "sha256": "f6506da9b51237e92c08f958ebfa71e86963df061621c3466b8ae1c070b10a75",
+    "failures": {
+      "G6-1": [
+        "373:unsafe_amp",
+        "522:low",
+        "522:mute",
+        "672:mute",
+        "894:musicA"
+      ],
+      "G8-1": [
+        "1865:unsafe_amp",
+        "2014:mute",
+        "2386:musicB"
+      ],
+      "G6-3": [
+        "373:unsafe_amp",
+        "672:low",
+        "672:mute",
+        "822:mute",
+        "1044:musicA"
+      ],
+      "G6-4": [
+        "673:unsafe_amp",
+        "822:low",
+        "822:mute"
+      ],
+      "G6-7": [
+        "523:unsafe_amp",
+        "672:low",
+        "822:low",
+        "972:mute",
+        "1194:musicA"
+      ],
+      "G7-5": [
+        "750:mute",
+        "972:musicA"
+      ],
+      "G8-5": [
+        "2537:unsafe_amp",
+        "2686:mute",
+        "2836:mute"
+      ]
+    }
+  },
+  "silent_amp": {
+    "sha256": "04d4b27c197fde5f5436c3b8352ba4e09fd7edc80f83732afd1172764440ea44",
+    "failures": {
+      "G1-2": [
+        "372:musicB"
+      ],
+      "G2-1": [
+        "372:musicA"
+      ],
+      "G2-2": [
+        "594:musicA"
+      ],
+      "G2-3": [
+        "1260:musicA"
+      ],
+      "G3-1": [
+        "744:musicA"
+      ],
+      "G3-2": [
+        "522:musicA"
+      ],
+      "G4-1": [
+        "1864:musicB"
+      ],
+      "G4-2": [
+        "522:musicA"
+      ],
+      "G5-1": [
+        "2944:musicA"
+      ],
+      "G5-2": [
+        "2144:musicA"
+      ],
+      "G6-1": [
+        "894:musicA"
+      ],
+      "G6-2": [
+        "522:musicA",
+        "672:musicA"
+      ],
+      "G8-1": [
+        "2386:musicB"
+      ],
+      "G2-4": [
+        "816:musicA"
+      ],
+      "G2-5": [
+        "1038:musicB"
+      ],
+      "G2-6": [
+        "1342:musicA"
+      ],
+      "G2-7": [
+        "1342:musicA"
+      ],
+      "G3-3": [
+        "672:musicB"
+      ],
+      "G3-4": [
+        "966:musicA"
+      ],
+      "G3-5": [
+        "672:musicA"
+      ],
+      "G4-3": [
+        "2014:musicB"
+      ],
+      "G4-4": [
+        "2014:musicA"
+      ],
+      "G5-5": [
+        "932:musicB"
+      ],
+      "G5-6": [
+        "3472:musicA"
+      ],
+      "G6-3": [
+        "1044:musicA"
+      ],
+      "G6-4": [
+        "672:musicB"
+      ],
+      "G7-2": [
+        "397:musicA"
+      ],
+      "G8-3": [
+        "5384:musicB"
+      ],
+      "G2-8": [
+        "4252:musicB"
+      ],
+      "G4-6": [
+        "2014:musicB"
+      ],
+      "G5-7": [
+        "3744:musicA"
+      ],
+      "G5-8": [
+        "2294:musicA"
+      ],
+      "G6-7": [
+        "522:musicA",
+        "1194:musicA"
+      ],
+      "G7-5": [
+        "972:musicA"
+      ],
+      "G8-2": [
+        "2494:musicB"
+      ],
+      "G8-4": [
+        "3614:musicB",
+        "3764:musicB"
+      ],
+      "G8-5": [
+        "1044:musicA",
+        "2536:musicB"
+      ]
+    }
+  },
+  "full_volume": {
+    "sha256": "fb79cef2f19f173a1d332e9cdac9012a8afae6f4480d18fac6d187099281c5a1",
+    "failures": {
+      "G2-2": [
+        "372:v1",
+        "594:v2"
+      ],
+      "G2-4": [
+        "594:v0"
+      ],
+      "G2-5": [
+        "1038:v2"
+      ],
+      "G2-6": [
+        "1342:v1"
+      ],
+      "G3-4": [
+        "744:v2",
+        "966:v2"
+      ],
+      "G7-3": [
+        "2366:v1"
+      ],
+      "G2-8": [
+        "4252:v1"
+      ]
+    }
+  },
+  "no_stall_recovery": {
+    "sha256": "290d2f40c19e160b26909c262ff35c1559be439ea034f3deb136144491486a6e",
+    "failures": {
+      "G3-3": [
+        "672:musicB"
+      ],
+      "G3-5": [
+        "522:gap",
+        "672:musicA"
+      ],
+      "G3-6": [
+        "894:mute",
+        "894:paused"
+      ]
+    }
+  },
+  "no_memory": {
+    "sha256": "945e284dfc6ae59a3ccf0e660863a24467801b6b60a5367fc5692951ff582a97",
+    "failures": {
+      "G1-4": [
+        "2022:b",
+        "2022:ready"
+      ],
+      "G4-5": [
+        "3070:b"
+      ]
+    }
+  },
+  "accept_intruder": {
+    "sha256": "e032a7715a53546729513e21b48b66e1a5dd374137811e68b9f23192b3e56b67",
+    "failures": {
+      "G4-2": [
+        "522:a",
+        "522:musicA"
+      ],
+      "G4-6": [
+        "1642:none"
+      ],
+      "G8-2": [
+        "672:none",
+        "2272:b",
+        "2494:musicB"
+      ]
+    }
+  }
+}

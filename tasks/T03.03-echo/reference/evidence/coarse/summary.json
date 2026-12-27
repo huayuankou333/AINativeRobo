@@ -1,0 +1,23 @@
+{
+  "wasm": "61bc6635c11f0d357bb6646d17c7496d392608bac206766cbd8cb2ffab5cff7b",
+  "step": 2,
+  "cases": 50,
+  "passed": 50,
+  "checks": 145,
+  "guarded": 205851,
+  "nativeComparisons": 0,
+  "groups": {
+    "public": [
+      15,
+      15
+    ],
+    "acceptance": [
+      25,
+      25
+    ],
+    "stress": [
+      10,
+      10
+    ]
+  }
+}

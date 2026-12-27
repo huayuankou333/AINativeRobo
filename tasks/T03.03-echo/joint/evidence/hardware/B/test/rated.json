@@ -1,0 +1,361 @@
+{
+  "note": "160 ms capture with software SDK substitutes. Full-scale sines, maximum user volume, not a music profile. 27 linear load/gain corners. Constant mean power; not lab results. USB budget ignores taper, source and thermal derating.",
+  "nominal": {
+    "gain_delta_dB": 0,
+    "Re_delta": 0,
+    "Cms_delta": 0,
+    "port_Vrms": 1.2047735649570261,
+    "port_W": 0.2682850268517167,
+    "dB120": 73.00221397294722,
+    "mid_mean_dB": 74.84477328155064,
+    "ripple_dB": 2.3703209417359687,
+    "xpeak_mm": 0.9011519133639514
+  },
+  "max_excursion_mm": 1.0593840651713846,
+  "min_dB120": 72.28927047054069,
+  "min_mid_mean_dB": 73.6731475841383,
+  "max_ripple_dB": 2.9099450415533283,
+  "battery": [
+    {
+      "case": "nom",
+      "load": "nominal",
+      "hours": 13.386,
+      "meets_6h_estimate": true,
+      "usb_net_A_approx": 0.3133
+    },
+    {
+      "case": "nom",
+      "load": "max_power",
+      "hours": 12.257,
+      "meets_6h_estimate": true,
+      "usb_net_A_approx": 0.2979
+    },
+    {
+      "case": "aged",
+      "load": "nominal",
+      "hours": 9.289,
+      "meets_6h_estimate": true,
+      "usb_net_A_approx": 0.2738
+    },
+    {
+      "case": "aged",
+      "load": "max_power",
+      "hours": 8.575,
+      "meets_6h_estimate": true,
+      "usb_net_A_approx": 0.2575
+    },
+    {
+      "case": "stress",
+      "load": "nominal",
+      "hours": 7.008,
+      "meets_6h_estimate": true,
+      "usb_net_A_approx": 0.2137
+    },
+    {
+      "case": "stress",
+      "load": "max_power",
+      "hours": 6.478,
+      "meets_6h_estimate": true,
+      "usb_net_A_approx": 0.1963
+    }
+  ],
+  "sweep": [
+    {
+      "gain_delta_dB": -0.6,
+      "Re_delta": -0.07,
+      "Cms_delta": -0.1,
+      "port_Vrms": 1.1243601109826677,
+      "port_W": 0.2445882624338816,
+      "dB120": 72.42307567705396,
+      "mid_mean_dB": 74.85811008103056,
+      "ripple_dB": 2.9099450415533283,
+      "xpeak_mm": 0.8358389666665029
+    },
+    {
+      "gain_delta_dB": -0.6,
+      "Re_delta": -0.07,
+      "Cms_delta": 0,
+      "port_Vrms": 1.1243601109826677,
+      "port_W": 0.24576054871987163,
+      "dB120": 72.46880584579473,
+      "mid_mean_dB": 74.8084136245091,
+      "ripple_dB": 2.757809064641961,
+      "xpeak_mm": 0.8803748741745254
+    },
+    {
+      "gain_delta_dB": -0.6,
+      "Re_delta": -0.07,
+      "Cms_delta": 0.1,
+      "port_Vrms": 1.1243601109826677,
+      "port_W": 0.24698220086032818,
+      "dB120": 72.48998490624345,
+      "mid_mean_dB": 74.76792115198629,
+      "ripple_dB": 2.6531709299051727,
+      "xpeak_mm": 0.9226849485439357
+    },
+    {
+      "gain_delta_dB": -0.6,
+      "Re_delta": 0,
+      "Cms_delta": -0.1,
+      "port_Vrms": 1.1243601109826677,
+      "port_W": 0.23256993810123572,
+      "dB120": 72.35595056612907,
+      "mid_mean_dB": 74.29505943046236,
+      "ripple_dB": 2.543605957687589,
+      "xpeak_mm": 0.8019937990025149
+    },
+    {
+      "gain_delta_dB": -0.6,
+      "Re_delta": 0,
+      "Cms_delta": 0,
+      "port_Vrms": 1.1243601109826677,
+      "port_W": 0.23366649011823465,
+      "dB120": 72.40221397294721,
+      "mid_mean_dB": 74.24477328155064,
+      "ripple_dB": 2.3703209417359687,
+      "xpeak_mm": 0.841003898818345
+    },
+    {
+      "gain_delta_dB": -0.6,
+      "Re_delta": 0,
+      "Cms_delta": 0.1,
+      "port_Vrms": 1.1243601109826677,
+      "port_W": 0.23483955739595852,
+      "dB120": 72.42172027488462,
+      "mid_mean_dB": 74.20381552182864,
+      "ripple_dB": 2.2497974728950965,
+      "xpeak_mm": 0.8775686725326791
+    },
+    {
+      "gain_delta_dB": -0.6,
+      "Re_delta": 0.07,
+      "Cms_delta": -0.1,
+      "port_Vrms": 1.1243601109826677,
+      "port_W": 0.22157409886544804,
+      "dB120": 72.28927047054069,
+      "mid_mean_dB": 73.76529861503177,
+      "ripple_dB": 2.247627086922691,
+      "xpeak_mm": 0.7765351840387784
+    },
+    {
+      "gain_delta_dB": -0.6,
+      "Re_delta": 0.07,
+      "Cms_delta": 0,
+      "port_Vrms": 1.1243601109826677,
+      "port_W": 0.22260797959857953,
+      "dB120": 72.33612816519825,
+      "mid_mean_dB": 73.71450525338246,
+      "ripple_dB": 2.0546951370333915,
+      "xpeak_mm": 0.811864253812856
+    },
+    {
+      "gain_delta_dB": -0.6,
+      "Re_delta": 0.07,
+      "Cms_delta": 0.1,
+      "port_Vrms": 1.1243601109826677,
+      "port_W": 0.2237422372349026,
+      "dB120": 72.35391962372728,
+      "mid_mean_dB": 73.6731475841383,
+      "ripple_dB": 1.918591316131824,
+      "xpeak_mm": 0.8446712467144153
+    },
+    {
+      "gain_delta_dB": 0,
+      "Re_delta": -0.07,
+      "Cms_delta": -0.1,
+      "port_Vrms": 1.2047735649570261,
+      "port_W": 0.28082489928909105,
+      "dB120": 73.02307567705395,
+      "mid_mean_dB": 75.45811008103058,
+      "ripple_dB": 2.9099450415533283,
+      "xpeak_mm": 0.8956175888530102
+    },
+    {
+      "gain_delta_dB": 0,
+      "Re_delta": -0.07,
+      "Cms_delta": 0,
+      "port_Vrms": 1.2047735649570261,
+      "port_W": 0.28217086403378167,
+      "dB120": 73.06880584579474,
+      "mid_mean_dB": 75.40841362450911,
+      "ripple_dB": 2.757809064641947,
+      "xpeak_mm": 0.9433386735241329
+    },
+    {
+      "gain_delta_dB": 0,
+      "Re_delta": -0.07,
+      "Cms_delta": 0.1,
+      "port_Vrms": 1.2047735649570261,
+      "port_W": 0.28357350836305634,
+      "dB120": 73.08998490624344,
+      "mid_mean_dB": 75.36792115198628,
+      "ripple_dB": 2.653170929905187,
+      "xpeak_mm": 0.9886747350169945
+    },
+    {
+      "gain_delta_dB": 0,
+      "Re_delta": 0,
+      "Cms_delta": -0.1,
+      "port_Vrms": 1.2047735649570261,
+      "port_W": 0.26702601668223963,
+      "dB120": 72.95595056612908,
+      "mid_mean_dB": 74.89505943046235,
+      "ripple_dB": 2.543605957687589,
+      "xpeak_mm": 0.8593518383120434
+    },
+    {
+      "gain_delta_dB": 0,
+      "Re_delta": 0,
+      "Cms_delta": 0,
+      "port_Vrms": 1.2047735649570261,
+      "port_W": 0.2682850268517167,
+      "dB120": 73.00221397294722,
+      "mid_mean_dB": 74.84477328155064,
+      "ripple_dB": 2.3703209417359687,
+      "xpeak_mm": 0.9011519133639514
+    },
+    {
+      "gain_delta_dB": 0,
+      "Re_delta": 0,
+      "Cms_delta": 0.1,
+      "port_Vrms": 1.2047735649570261,
+      "port_W": 0.2696318882948948,
+      "dB120": 73.02172027488461,
+      "mid_mean_dB": 74.80381552182864,
+      "ripple_dB": 2.2497974728950965,
+      "xpeak_mm": 0.9403317742905047
+    },
+    {
+      "gain_delta_dB": 0,
+      "Re_delta": 0.07,
+      "Cms_delta": -0.1,
+      "port_Vrms": 1.2047735649570261,
+      "port_W": 0.25440110404227245,
+      "dB120": 72.8892704705407,
+      "mid_mean_dB": 74.36529861503176,
+      "ripple_dB": 2.247627086922691,
+      "xpeak_mm": 0.8320724408937885
+    },
+    {
+      "gain_delta_dB": 0,
+      "Re_delta": 0.07,
+      "Cms_delta": 0,
+      "port_Vrms": 1.2047735649570261,
+      "port_W": 0.2555881579502133,
+      "dB120": 72.93612816519824,
+      "mid_mean_dB": 74.31450525338245,
+      "ripple_dB": 2.0546951370333915,
+      "xpeak_mm": 0.8699282211927991
+    },
+    {
+      "gain_delta_dB": 0,
+      "Re_delta": 0.07,
+      "Cms_delta": 0.1,
+      "port_Vrms": 1.2047735649570261,
+      "port_W": 0.25689045996306814,
+      "dB120": 72.95391962372727,
+      "mid_mean_dB": 74.2731475841383,
+      "ripple_dB": 1.9185913161318382,
+      "xpeak_mm": 0.9050815474336129
+    },
+    {
+      "gain_delta_dB": 0.6,
+      "Re_delta": -0.07,
+      "Cms_delta": -0.1,
+      "port_Vrms": 1.290938133291387,
+      "port_W": 0.3224301251252673,
+      "dB120": 73.62307567705396,
+      "mid_mean_dB": 76.05811008103058,
+      "ripple_dB": 2.909945041553314,
+      "xpeak_mm": 0.9596715365663576
+    },
+    {
+      "gain_delta_dB": 0.6,
+      "Re_delta": -0.07,
+      "Cms_delta": 0,
+      "port_Vrms": 1.290938133291387,
+      "port_W": 0.32397549942129095,
+      "dB120": 73.66880584579474,
+      "mid_mean_dB": 76.0084136245091,
+      "ripple_dB": 2.757809064641961,
+      "xpeak_mm": 1.010805600058344
+    },
+    {
+      "gain_delta_dB": 0.6,
+      "Re_delta": -0.07,
+      "Cms_delta": 0.1,
+      "port_Vrms": 1.290938133291387,
+      "port_W": 0.3255859505876197,
+      "dB120": 73.68998490624344,
+      "mid_mean_dB": 75.96792115198627,
+      "ripple_dB": 2.653170929905187,
+      "xpeak_mm": 1.0593840651713846
+    },
+    {
+      "gain_delta_dB": 0.6,
+      "Re_delta": 0,
+      "Cms_delta": -0.1,
+      "port_Vrms": 1.290938133291387,
+      "port_W": 0.3065868880876005,
+      "dB120": 73.55595056612907,
+      "mid_mean_dB": 75.49505943046236,
+      "ripple_dB": 2.543605957687589,
+      "xpeak_mm": 0.9208120847427805
+    },
+    {
+      "gain_delta_dB": 0.6,
+      "Re_delta": 0,
+      "Cms_delta": 0,
+      "port_Vrms": 1.290938133291387,
+      "port_W": 0.30803242517318696,
+      "dB120": 73.60221397294721,
+      "mid_mean_dB": 75.44477328155064,
+      "ripple_dB": 2.3703209417359687,
+      "xpeak_mm": 0.9656016721212808
+    },
+    {
+      "gain_delta_dB": 0.6,
+      "Re_delta": 0,
+      "Cms_delta": 0.1,
+      "port_Vrms": 1.290938133291387,
+      "port_W": 0.3095788290168265,
+      "dB120": 73.62172027488461,
+      "mid_mean_dB": 75.40381552182865,
+      "ripple_dB": 2.2497974728950965,
+      "xpeak_mm": 1.0075836494806076
+    },
+    {
+      "gain_delta_dB": 0.6,
+      "Re_delta": 0.07,
+      "Cms_delta": -0.1,
+      "port_Vrms": 1.290938133291387,
+      "port_W": 0.2920915489189404,
+      "dB120": 73.48927047054069,
+      "mid_mean_dB": 74.96529861503177,
+      "ripple_dB": 2.247627086922691,
+      "xpeak_mm": 0.8915816837738718
+    },
+    {
+      "gain_delta_dB": 0.6,
+      "Re_delta": 0.07,
+      "Cms_delta": 0,
+      "port_Vrms": 1.290938133291387,
+      "port_W": 0.2934544691622546,
+      "dB120": 73.53612816519825,
+      "mid_mean_dB": 74.91450525338244,
+      "ripple_dB": 2.0546951370333915,
+      "xpeak_mm": 0.9321448831790949
+    },
+    {
+      "gain_delta_dB": 0.6,
+      "Re_delta": 0.07,
+      "Cms_delta": 0.1,
+      "port_Vrms": 1.290938133291387,
+      "port_W": 0.2949497119345966,
+      "dB120": 73.55391962372727,
+      "mid_mean_dB": 74.87314758413831,
+      "ripple_dB": 1.9185913161318382,
+      "xpeak_mm": 0.9698123508894427
+    }
+  ]
+}

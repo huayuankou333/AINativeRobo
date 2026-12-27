@@ -1,0 +1,7 @@
+body ok
+grill 349
+mechanical ok
+harness ok
+{'valid': 149, 'booleans': 247, 'overlap_mm3': [], 'excluded': ['finish: copper, metallization, switch leads'], 'grille_holes': 349, 'open_mm2': 1796.3677058708895, 'air_before_driver_L': 0.6259896704474638, 'button_gap': 0.25, 'pcb_mounts': [(23, 20), (117, 20), (23, 66), (117, 66)], 'grille_rest_mm': 4.9, 'margin_after_3p5mm_mm': 1.4, 'buttons': [{'key': 'button1', 'gap_mm': 0.25, 'assumed_throw_mm': 0.25, 'samples': 5}, {'key': 'button2', 'gap_mm': 0.25, 'assumed_throw_mm': 0.25, 'samples': 5}, {'key': 'button3', 'gap_mm': 0.25, 'assumed_throw_mm': 0.25, 'samples': 5}], 'overall_mm': [140.0, 112.2, 102.42]}
+STEP saved
+done

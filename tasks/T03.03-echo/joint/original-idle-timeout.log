@@ -1,0 +1,42 @@
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 246, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 205, in _process_chunk
+    return [fn(*args) for args in chunk]
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 205, in <listcomp>
+    return [fn(*args) for args in chunk]
+  File "/opt/vrz-sandbox/t03-03-joint/delivery/panel.py", line 27, in run
+    r=joint.evaluate(('A',name,8)); folder=D/'evidence/jointA'/name;rows=list(csv.DictReader((folder/'trace.csv').open()))
+  File "/opt/vrz-sandbox/t03-03-joint/delivery/joint.py", line 88, in evaluate
+    tl,u,drv,coil,velocity,cmv=spice('load',net);cm=float(next(line.split()[-1] for line in net.splitlines() if line.startswith('Cm ')));disp=cmv*cm*1000
+  File "/opt/vrz-sandbox/t03-03-joint/delivery/joint.py", line 38, in spice
+    (folder/(id+'.cir')).write_text(net);log=sp.run([T/'usr/bin/ngspice','-n','-b',id+'.cir'],cwd=folder,env=env,stdout=sp.PIPE,stderr=sp.STDOUT,timeout=200);(folder/(id+'.log')).write_bytes(log.stdout);log.check_returncode();return np.loadtxt(folder/(id+'.dat')).T
+  File "/usr/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 2022, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib/python3.10/subprocess.py", line 1198, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '[PosixPath('/opt/vrz-sandbox/tools/usr/bin/ngspice'), '-n', '-b', 'load.cir']' timed out after 200 seconds
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/vrz-sandbox/t03-03-joint/delivery/panel.py", line 36, in <module>
+    with cf.ProcessPoolExecutor(2) as pool: normal,lost=list(pool.map(run,[False,True]))
+  File "/usr/lib/python3.10/concurrent/futures/process.py", line 575, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+subprocess.TimeoutExpired: Command '[PosixPath('/opt/vrz-sandbox/tools/usr/bin/ngspice'), '-n', '-b', 'load.cir']' timed out after 200 seconds

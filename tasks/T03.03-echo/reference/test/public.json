@@ -1,0 +1,107 @@
+[
+  {
+    "id": "G1-1",
+    "group": "首次使用",
+    "split": "public",
+    "name": "空记录上电并首次接入 A",
+    "script": "!find a !a !mute !ready"
+  },
+  {
+    "id": "G1-2",
+    "group": "首次使用",
+    "split": "public",
+    "name": "先配对 B 并手动播放",
+    "script": "b !b k !musicB"
+  },
+  {
+    "id": "G2-1",
+    "group": "日常播放",
+    "split": "public",
+    "name": "机身启动与暂停",
+    "script": "a k !musicA k !paused !mute"
+  },
+  {
+    "id": "G2-2",
+    "group": "日常播放",
+    "split": "public",
+    "name": "播放中提高一级音量",
+    "script": "a k !v1 p !v2 !musicA"
+  },
+  {
+    "id": "G2-3",
+    "group": "日常播放",
+    "split": "public",
+    "name": "音量上限不循环",
+    "script": "a p p p p !v3 k !musicA"
+  },
+  {
+    "id": "G3-1",
+    "group": "跨端同步",
+    "split": "public",
+    "name": "手机暂停后机身续播",
+    "script": "a k remotePause !mute k !musicA"
+  },
+  {
+    "id": "G3-2",
+    "group": "跨端同步",
+    "split": "public",
+    "name": "手机改变音量",
+    "script": "a k vol:3 !v3 !musicA m !v2"
+  },
+  {
+    "id": "G4-1",
+    "group": "双人交接",
+    "split": "public",
+    "name": "A 主动交接给 B",
+    "script": "a k swap !none !mute b !b !mute k !musicB"
+  },
+  {
+    "id": "G4-2",
+    "group": "双人交接",
+    "split": "public",
+    "name": "拒绝未授权的 B 抢占",
+    "script": "a k b !a !musicA"
+  },
+  {
+    "id": "G5-1",
+    "group": "异常恢复",
+    "split": "public",
+    "name": "无响应后手动重试",
+    "script": "a drop k wait:2200 !timeout !mute k !musicA"
+  },
+  {
+    "id": "G5-2",
+    "group": "异常恢复",
+    "split": "public",
+    "name": "断线重连静音",
+    "script": "a k off !none !mute wait:1400 !a !mute k !musicA"
+  },
+  {
+    "id": "G6-1",
+    "group": "电源管理",
+    "split": "public",
+    "name": "低电停机与外部供电",
+    "script": "a k low !low !mute plug !mute k !musicA"
+  },
+  {
+    "id": "G6-2",
+    "group": "电源管理",
+    "split": "public",
+    "name": "正常带载切换电源",
+    "script": "a k plug !musicA unplug !musicA"
+  },
+  {
+    "id": "G7-1",
+    "group": "误操作与安全",
+    "split": "public",
+    "name": "播放键毛刺",
+    "script": "a blip !mute !ready"
+  },
+  {
+    "id": "G8-1",
+    "group": "综合场景",
+    "split": "public",
+    "name": "使用中交接和低电",
+    "script": "a k swap b k low !mute plug k !musicB"
+  }
+]

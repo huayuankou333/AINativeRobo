@@ -1,0 +1,32 @@
+{
+  "schematic_parts": 50,
+  "tracks": 255,
+  "vias": 82,
+  "gpio": {
+    "KEY_M": 32,
+    "KEY_PLAY": 25,
+    "KEY_P": 33,
+    "PG_N": 35,
+    "VBAT_ADC": 34,
+    "AMP_EN": 16,
+    "STATUS": 26,
+    "BCK": 19,
+    "WS": 21,
+    "DOUT": 18
+  },
+  "wire_count": 9,
+  "spk_trace_mm": [
+    7.8071067811865476,
+    8.262741699796948
+  ],
+  "copper_ohm": 0.0329814509300185,
+  "loom_ohm": 0.015130000000000001,
+  "assumed_35um_copper": true,
+  "estimated_net_litres": 0.5559896704474638,
+  "adc_crossing_ms": 46.665,
+  "frequency_points": 971,
+  "independent_current_error_A": 6.67737413944396e-10,
+  "dB315_at_1Vrms": 73.58970083612685,
+  "max_peak_mm": 0.7479844674391696,
+  "note": "Simulated load only: fixed 1 Vrms differential stimulus, estimated driver displacement 70 cm3. No battery life, RF, Class D or charge qualification."
+}

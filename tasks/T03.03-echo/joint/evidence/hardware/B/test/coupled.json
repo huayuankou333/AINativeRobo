@@ -1,0 +1,1 @@
+{"projections": [{"case": "nom", "cell_Ah": 3.2, "series_ohm": 0.105, "logic_A": 0.115, "amp_eff": 0.85}, {"case": "aged", "cell_Ah": 2.72, "series_ohm": 0.16, "logic_A": 0.15, "amp_eff": 0.8}, {"case": "stress", "cell_Ah": 2.72, "series_ohm": 0.24, "logic_A": 0.205, "amp_eff": 0.75}], "full_scale_Vpeak": 5.07592267808156}

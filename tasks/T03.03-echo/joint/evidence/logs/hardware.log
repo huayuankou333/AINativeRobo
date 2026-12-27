@@ -1,0 +1,34 @@
+15:40:55: Warning: Invalid lock file '/tmp/org.kicad.kicad/instances/kicad-cli-9.0'.
+A PCB exported
+B PCB exported
+/opt/vrz-sandbox/.venv/lib/python3.10/site-packages/cadquery/utils.py:39: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+/opt/vrz-sandbox/.venv/lib/python3.10/site-packages/cadquery/utils.py:39: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+15:42:15: Debug: Adding duplicate image handler for 'PNG file'
+15:42:15: Debug: Adding duplicate image handler for 'JPEG file'
+15:42:15: Debug: Adding duplicate image handler for 'TIFF file'
+15:42:15: Debug: Adding duplicate image handler for 'GIF file'
+15:42:15: Debug: Adding duplicate image handler for 'PNM file'
+15:42:15: Debug: Adding duplicate image handler for 'PCX file'
+15:42:15: Debug: Adding duplicate image handler for 'IFF file'
+15:42:15: Debug: Adding duplicate image handler for 'Windows icon file'
+15:42:15: Debug: Adding duplicate image handler for 'Windows cursor file'
+15:42:15: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+15:42:15: Debug: Adding duplicate image handler for 'TGA file'
+15:42:15: Debug: Adding duplicate image handler for 'XPM file'
+15:42:16: Debug: Adding duplicate image handler for 'PNG file'
+15:42:16: Debug: Adding duplicate image handler for 'JPEG file'
+15:42:16: Debug: Adding duplicate image handler for 'TIFF file'
+15:42:16: Debug: Adding duplicate image handler for 'GIF file'
+15:42:16: Debug: Adding duplicate image handler for 'PNM file'
+15:42:16: Debug: Adding duplicate image handler for 'PCX file'
+15:42:16: Debug: Adding duplicate image handler for 'IFF file'
+15:42:16: Debug: Adding duplicate image handler for 'Windows icon file'
+15:42:16: Debug: Adding duplicate image handler for 'Windows cursor file'
+15:42:16: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+15:42:16: Debug: Adding duplicate image handler for 'TGA file'
+15:42:16: Debug: Adding duplicate image handler for 'XPM file'
+A done
+B done
+HARDWARE_PASS

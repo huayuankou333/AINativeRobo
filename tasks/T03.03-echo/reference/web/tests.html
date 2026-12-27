@@ -1,0 +1,6 @@
+<div id="bar" hidden><strong id="now"></strong><button id="mini"></button><button id="backDeck">返回操作面板</button></div><details id="lab" class="box" open><summary>联动测试 <small>向模拟手机与电源注入事件，观察机身反馈</small></summary>
+<div class="labcols"><div><div class="tools"><button id="stall">模拟卡顿</button><button id="fail">下次播放无响应</button><button id="low">模拟低电</button><button id="offLink">断开连接</button><button id="boot">重启音箱</button><button id="sleep">快进 5 分钟</button><button id="offUnit">长按关机</button><button id="forget">双键清除记忆</button><button id="resetLive">重置体验</button></div>
+<p>试试：连接 A，点机身中键播放，再连接 B 试抢播。点「交接手机」后 15 秒内接入 B，按播放键试听。若无人接手，音箱会尝试重连 A。</p>
+<div id="readouts"></div></div><div><div id="events" role="log" aria-label="最近操作"></div><p id="ledLegend">绿灯：慢闪待连接，快闪交接，双闪超时，三闪低电。琥珀灯为模拟充电指示。</p></div></div>
+<p>本页把三个机身键送入与 ESP32 共用的 C++ 控制核心，WebAssembly 处理播放许可与逐帧增益。两台手机、无线通知、电池和充电为模拟输入；文字提示与日志属于测试界面，实物没有屏幕。此页不连接真实手机。</p>
+<div class="credits">内置曲目：《潮汐来信》《夜航》为本演示原创合成乐曲；巴赫《C 大调前奏曲》BWV 846 选用开头四小节，依据 <a href="https://imslp.org/wiki/The_Well-Tempered_Clavier,_Book_1,_BWV_846-869_(Bach,_Johann_Sebastian)" target="_blank" rel="noopener">1866 年 Bach-Gesellschaft 版（Franz Kroll 编）</a>公版乐谱重新合成，未使用现成录音。</div></details>

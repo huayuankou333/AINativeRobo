@@ -1,0 +1,84 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-26T15:42:18+0800",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.9",
+    "schematic_parity": [],
+    "source": "short.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "顶层阻焊开窗区域与不同网络的项目相连",
+            "items": [
+                {
+                    "description": "走线 [/SP_P] (F.Cu), 长度: 2.5400 mm",
+                    "pos": {
+                        "x": 55.73,
+                        "y": 5.0
+                    },
+                    "uuid": "3db336c7-f64a-4d9f-93ce-bb4464011a17"
+                },
+                {
+                    "description": "J3 的PTH 焊盘 1 [/SP_N]",
+                    "pos": {
+                        "x": 55.73,
+                        "y": 5.0
+                    },
+                    "uuid": "41ced091-7d47-4368-8b48-b66490da41e2"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "短路了两个不同网络的项目 (网络 /SP_P 和 /SP_N)",
+            "items": [
+                {
+                    "description": "走线 [/SP_P] (F.Cu), 长度: 2.5400 mm",
+                    "pos": {
+                        "x": 55.73,
+                        "y": 5.0
+                    },
+                    "uuid": "3db336c7-f64a-4d9f-93ce-bb4464011a17"
+                },
+                {
+                    "description": "走线 [/SP_N] (F.Cu), 长度: 2.2627 mm",
+                    "pos": {
+                        "x": 57.3,
+                        "y": 6.6
+                    },
+                    "uuid": "fc6d7317-553f-4ca1-bb5c-6de30510908e"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "短路了两个不同网络的项目 (网络 /SP_P 和 /SP_N)",
+            "items": [
+                {
+                    "description": "走线 [/SP_P] (F.Cu), 长度: 2.5400 mm",
+                    "pos": {
+                        "x": 55.73,
+                        "y": 5.0
+                    },
+                    "uuid": "3db336c7-f64a-4d9f-93ce-bb4464011a17"
+                },
+                {
+                    "description": "J3 的PTH 焊盘 1 [/SP_N]",
+                    "pos": {
+                        "x": 55.73,
+                        "y": 5.0
+                    },
+                    "uuid": "41ced091-7d47-4368-8b48-b66490da41e2"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        }
+    ]
+}

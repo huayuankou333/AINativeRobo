@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pio/
+.venv/
+.env
+.env.*
+*.kicad_prl
+*-backups/
+/T03.03-public.zip

@@ -1,0 +1,37 @@
+Warning: vport: no DC value, transient time 0 value used
+
+No compatibility mode selected!
+
+
+Circuit: t03a: small signal test from btl differential port at 1.00 vrms, no chip macromodel
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+port                                         0
+loom                                         0
+drv                                          0
+e                                            0
+r                                            0
+l                                            0
+k                                            0
+f                                            0
+m                                            0
+c                                            0
+d                                            0
+hforce#branch                                0
+ve#branch                                    0
+hback#branch                                 0
+vm#branch                                    0
+lm#branch                                    0
+le#branch                                    0
+vport#branch                                 0
+
+ Reference value :  0.00000e+00 Reference value :  1.37616e-01 Reference value :  1.79574e-01 Reference value :  2.08023e-01 Reference value :  2.32708e-01 Reference value :  2.53762e-01 Reference value :  2.72792e-01 Reference value :  2.89937e-01 Reference value :  3.06105e-01 Reference value :  3.21318e-01 Reference value :  3.35318e-01 Reference value :  3.48917e-01 Reference value :  3.61735e-01 Reference value :  3.72958e-01 Reference value :  3.83711e-01 Reference value :  3.95353e-01 Reference value :  4.06190e-01 Reference value :  4.17105e-01 Reference value :  4.27604e-01 Reference value :  4.37272e-01 Reference value :  4.47083e-01 Reference value :  4.56732e-01 Reference value :  4.65270e-01 Reference value :  4.74312e-01 Reference value :  4.82355e-01 Reference value :  4.90610e-01 Reference value :  5.07724e-01 Reference value :  5.28348e-01 Reference value :  5.48924e-01 Reference value :  5.69580e-01
+No. of Data Rows : 132669
+ngspice-36 done

@@ -1,0 +1,1775 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/opt/vrz-sandbox/t03-03-joint/A/pcb/Echo.kicad_sch</source>
+    <date>2026-12-26T15:40:57+0800</date>
+    <tool>Eeschema 9.0.9-9.0.9~ubuntu22.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>Echo.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n</value>
+      <footprint>T03:C1</footprint>
+      <fields>
+        <field name="Footprint">T03:C1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>839b8181-f0f7-510a-ab7d-1c095cf8180c</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>10u</value>
+      <footprint>T03:C2</footprint>
+      <fields>
+        <field name="Footprint">T03:C2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>106d9e25-2819-569a-84db-b9cd1ff5771a</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>1u</value>
+      <footprint>T03:C3</footprint>
+      <fields>
+        <field name="Footprint">T03:C3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d3177ba9-00a1-5328-8776-3b68782c4527</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>T03:C4</footprint>
+      <fields>
+        <field name="Footprint">T03:C4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>87e08488-4b1d-508d-9b31-4cac3199b68a</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>100n</value>
+      <footprint>T03:C5</footprint>
+      <fields>
+        <field name="Footprint">T03:C5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d66987d4-91d0-5e35-b272-89e7199c7099</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>10u</value>
+      <footprint>T03:C6</footprint>
+      <fields>
+        <field name="Footprint">T03:C6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd9bdc06-e3c0-541e-a896-e8201bdadb8e</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>10u</value>
+      <footprint>T03:C7</footprint>
+      <fields>
+        <field name="Footprint">T03:C7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f36345e2-36e8-5126-860d-f887cb08d920</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>10u</value>
+      <footprint>T03:C8</footprint>
+      <fields>
+        <field name="Footprint">T03:C8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6ec259f5-31bf-50d5-ba86-d1c24a410c53</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>4u7</value>
+      <footprint>T03:C9</footprint>
+      <fields>
+        <field name="Footprint">T03:C9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6220f611-46e3-5c42-bdf1-bcf597154b91</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>10u</value>
+      <footprint>T03:C10</footprint>
+      <fields>
+        <field name="Footprint">T03:C10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>156041e7-7481-5afe-bc8d-6ed87bcffcb8</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>10u</value>
+      <footprint>T03:C11</footprint>
+      <fields>
+        <field name="Footprint">T03:C11</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C11" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62e25223-4316-5d6a-ad16-195894a2f7c9</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>22u</value>
+      <footprint>T03:C12</footprint>
+      <fields>
+        <field name="Footprint">T03:C12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>37f2b7a2-9f07-5d51-9bc0-e78afd1dee1a</tstamps>
+    </comp>
+    <comp ref="C13">
+      <value>22u</value>
+      <footprint>T03:C13</footprint>
+      <fields>
+        <field name="Footprint">T03:C13</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C13" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f385d38a-da7b-510e-90c1-360057669fb4</tstamps>
+    </comp>
+    <comp ref="C14">
+      <value>10n</value>
+      <footprint>T03:C14</footprint>
+      <fields>
+        <field name="Footprint">T03:C14</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C14" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49d6da4a-912c-5f5c-b9c2-9a990a8640f6</tstamps>
+    </comp>
+    <comp ref="C15">
+      <value>10n</value>
+      <footprint>T03:C15</footprint>
+      <fields>
+        <field name="Footprint">T03:C15</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C15" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62f4265e-5678-5aec-aeec-827976bee4f2</tstamps>
+    </comp>
+    <comp ref="C16">
+      <value>10n</value>
+      <footprint>T03:C16</footprint>
+      <fields>
+        <field name="Footprint">T03:C16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_C16" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>50b2c8ec-8a53-592e-ba9a-d3f324e7e98b</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>AMBER</value>
+      <footprint>T03:D1</footprint>
+      <fields>
+        <field name="Footprint">T03:D1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_D1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e196d653-8263-537b-bc7c-e9b75178e006</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>GREEN</value>
+      <footprint>T03:D2</footprint>
+      <fields>
+        <field name="Footprint">T03:D2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_D2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3f13202c-ad72-5cc3-8941-f38e92fb4b58</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>SMAJ5.0A</value>
+      <footprint>T03:D3</footprint>
+      <fields>
+        <field name="Footprint">T03:D3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_D3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df792498-2083-5873-821d-1837e35c8039</tstamps>
+    </comp>
+    <comp ref="F1">
+      <value>PTC-750mA</value>
+      <footprint>T03:F1</footprint>
+      <fields>
+        <field name="Footprint">T03:F1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_F1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49cde45e-a37c-54fc-ac87-401405b6be49</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>USB-C_PANEL</value>
+      <footprint>T03:J1</footprint>
+      <fields>
+        <field name="Footprint">T03:J1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="IC_J1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c2939ee-5c3b-5bea-a59b-440a8bcd7876</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>PACK_1S_NTC</value>
+      <footprint>T03:J2</footprint>
+      <fields>
+        <field name="Footprint">T03:J2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="IC_J2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aead6162-da10-51b4-8bdb-74847e3a2aca</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>ND65-4</value>
+      <footprint>T03:J3</footprint>
+      <fields>
+        <field name="Footprint">T03:J3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_J3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9825af0-3c3d-55d1-bfce-c361e8fcb9c8</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>UART_3V3</value>
+      <footprint>T03:J4</footprint>
+      <fields>
+        <field name="Footprint">T03:J4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="IC_J4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f9e8139-23ff-5d32-a4df-ce2cb97db9d3</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>T03:R1</footprint>
+      <fields>
+        <field name="Footprint">T03:R1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a80feea4-acd2-5a7c-8f3f-549b88b4dfef</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>T03:R2</footprint>
+      <fields>
+        <field name="Footprint">T03:R2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89f02a7b-8703-5149-a2d5-951d82e6c108</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>100k</value>
+      <footprint>T03:R3</footprint>
+      <fields>
+        <field name="Footprint">T03:R3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a5808f9-50d7-5ae6-8771-4578b38b32c9</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>100k</value>
+      <footprint>T03:R4</footprint>
+      <fields>
+        <field name="Footprint">T03:R4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>03e1ccc6-f78d-52b6-b4de-62b0a28e2fd2</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>T03:R5</footprint>
+      <fields>
+        <field name="Footprint">T03:R5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62ce92f0-7254-5f50-8fcb-4f96b653c236</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>22R</value>
+      <footprint>T03:R6</footprint>
+      <fields>
+        <field name="Footprint">T03:R6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d55a8c9-9b5f-5f81-8cc6-767f1ff9ea0a</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>22R</value>
+      <footprint>T03:R7</footprint>
+      <fields>
+        <field name="Footprint">T03:R7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>31b643b4-5b02-53ba-91d0-b8cdc949ca37</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>22R</value>
+      <footprint>T03:R8</footprint>
+      <fields>
+        <field name="Footprint">T03:R8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e45b4d7-4501-5f32-acbf-c954c7ef9fe9</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>47k</value>
+      <footprint>T03:R9</footprint>
+      <fields>
+        <field name="Footprint">T03:R9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57d88cca-c465-56a7-9697-24088da45683</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>2k</value>
+      <footprint>T03:R10</footprint>
+      <fields>
+        <field name="Footprint">T03:R10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9b25978-2ed8-5ff3-8f29-1cc997d9e379</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>68k</value>
+      <footprint>T03:R11</footprint>
+      <fields>
+        <field name="Footprint">T03:R11</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R11" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bc29955-0187-5d7e-be3b-06173e808989</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>1k62</value>
+      <footprint>T03:R12</footprint>
+      <fields>
+        <field name="Footprint">T03:R12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00a379d1-844c-57f4-98f6-054b36ad44d4</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>5k1</value>
+      <footprint>T03:R13</footprint>
+      <fields>
+        <field name="Footprint">T03:R13</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R13" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96ddd55b-fd97-55ab-9aca-2cd39f636a9c</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>5k1</value>
+      <footprint>T03:R14</footprint>
+      <fields>
+        <field name="Footprint">T03:R14</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R14" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>33e8f518-5e0a-57d8-ac79-f2a3493f57b6</tstamps>
+    </comp>
+    <comp ref="R15">
+      <value>2k2</value>
+      <footprint>T03:R15</footprint>
+      <fields>
+        <field name="Footprint">T03:R15</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R15" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>22eb73a9-f3a3-5dc8-ab38-b6c47f28dfa2</tstamps>
+    </comp>
+    <comp ref="R16">
+      <value>1k</value>
+      <footprint>T03:R16</footprint>
+      <fields>
+        <field name="Footprint">T03:R16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R16" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb7df51f-384b-5acc-a3f4-337282dc29fa</tstamps>
+    </comp>
+    <comp ref="R17">
+      <value>10k</value>
+      <footprint>T03:R17</footprint>
+      <fields>
+        <field name="Footprint">T03:R17</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R17" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd9ba548-38c3-5ab3-a515-7b1282c715bd</tstamps>
+    </comp>
+    <comp ref="R18">
+      <value>10k</value>
+      <footprint>T03:R18</footprint>
+      <fields>
+        <field name="Footprint">T03:R18</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R18" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a9d026d-a2b2-5836-9e9f-06841a55cd39</tstamps>
+    </comp>
+    <comp ref="R19">
+      <value>10k</value>
+      <footprint>T03:R19</footprint>
+      <fields>
+        <field name="Footprint">T03:R19</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="Pair_R19" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1f47e8f-d396-56cc-a548-6a70da477b3a</tstamps>
+    </comp>
+    <comp ref="SW1">
+      <value>TACT-6x6-H5</value>
+      <footprint>T03:SW1</footprint>
+      <fields>
+        <field name="Footprint">T03:SW1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="IC_SW1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3800793c-ebc1-5fcc-8534-052890e7f231</tstamps>
+    </comp>
+    <comp ref="SW2">
+      <value>TACT-6x6-H5</value>
+      <footprint>T03:SW2</footprint>
+      <fields>
+        <field name="Footprint">T03:SW2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="IC_SW2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd311d46-cbaf-5f82-a95f-7d1556183973</tstamps>
+    </comp>
+    <comp ref="SW3">
+      <value>TACT-6x6-H5</value>
+      <footprint>T03:SW3</footprint>
+      <fields>
+        <field name="Footprint">T03:SW3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="IC_SW3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7387a91f-2008-59c7-8821-5497e6537486</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>ESP32-WROOM-32E-N4</value>
+      <footprint>T03:U1</footprint>
+      <fields>
+        <field name="Footprint">T03:U1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="IC_U1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>46ae1a01-0c5e-5a63-8459-ce482b2dbbb0</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>MAX98357AETE+</value>
+      <footprint>T03:U2</footprint>
+      <fields>
+        <field name="Footprint">T03:U2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="IC_U2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>460c4aaa-2393-579d-8595-f64d75facabd</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>BQ24074RGTR</value>
+      <footprint>T03:U3</footprint>
+      <fields>
+        <field name="Footprint">T03:U3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="IC_U3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>86b0d19a-c5f1-5f14-9f63-6084916b1df4</tstamps>
+    </comp>
+    <comp ref="U4">
+      <value>AP2112K-3.3</value>
+      <footprint>T03:U4</footprint>
+      <fields>
+        <field name="Footprint">T03:U4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="T03" part="IC_U4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="Echo.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0fd4c80b-a4f7-5aa5-aac3-667d0d61d0af</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="T03" part="IC_J1">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">USB-C_PANEL</field>
+        <field name="Footprint">T03:J1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RAW5" type="passive"/>
+        <pin num="2" name="CC1" type="passive"/>
+        <pin num="3" name="CC2" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="IC_J2">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">PACK_1S_NTC</field>
+        <field name="Footprint">T03:J2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BAT" type="passive"/>
+        <pin num="2" name="NTC" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="IC_J4">
+      <fields>
+        <field name="Reference">J4</field>
+        <field name="Value">UART_3V3</field>
+        <field name="Footprint">T03:J4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="TX" type="passive"/>
+        <pin num="3" name="RX" type="passive"/>
+        <pin num="4" name="RESET" type="passive"/>
+        <pin num="5" name="BOOT" type="passive"/>
+        <pin num="6" name="V33" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="IC_SW1">
+      <fields>
+        <field name="Reference">SW1</field>
+        <field name="Value">TACT-6x6-H5</field>
+        <field name="Footprint">T03:SW1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="KEY_M" type="passive"/>
+        <pin num="2" name="KEY_M" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="IC_SW2">
+      <fields>
+        <field name="Reference">SW2</field>
+        <field name="Value">TACT-6x6-H5</field>
+        <field name="Footprint">T03:SW2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="KEY_PLAY" type="passive"/>
+        <pin num="2" name="KEY_PLAY" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="IC_SW3">
+      <fields>
+        <field name="Reference">SW3</field>
+        <field name="Value">TACT-6x6-H5</field>
+        <field name="Footprint">T03:SW3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="KEY_P" type="passive"/>
+        <pin num="2" name="KEY_P" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="IC_U1">
+      <fields>
+        <field name="Reference">U1</field>
+        <field name="Value">ESP32-WROOM-32E-N4</field>
+        <field name="Footprint">T03:U1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="3V3" type="passive"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="VP" type="passive"/>
+        <pin num="5" name="VN" type="passive"/>
+        <pin num="6" name="IO34" type="input"/>
+        <pin num="7" name="IO35" type="input"/>
+        <pin num="8" name="IO32" type="input"/>
+        <pin num="9" name="IO33" type="input"/>
+        <pin num="10" name="IO25" type="input"/>
+        <pin num="11" name="IO26" type="output"/>
+        <pin num="12" name="IO27" type="passive"/>
+        <pin num="13" name="IO14" type="passive"/>
+        <pin num="14" name="IO12" type="passive"/>
+        <pin num="15" name="GND" type="passive"/>
+        <pin num="16" name="IO13" type="passive"/>
+        <pin num="17" name="NC" type="passive"/>
+        <pin num="18" name="NC" type="passive"/>
+        <pin num="19" name="NC" type="passive"/>
+        <pin num="20" name="NC" type="passive"/>
+        <pin num="21" name="NC" type="passive"/>
+        <pin num="22" name="NC" type="passive"/>
+        <pin num="23" name="IO15" type="passive"/>
+        <pin num="24" name="IO2" type="passive"/>
+        <pin num="25" name="IO0" type="passive"/>
+        <pin num="26" name="IO4" type="passive"/>
+        <pin num="27" name="IO16" type="output"/>
+        <pin num="28" name="IO17" type="passive"/>
+        <pin num="29" name="IO5" type="passive"/>
+        <pin num="30" name="IO18" type="output"/>
+        <pin num="31" name="IO19" type="output"/>
+        <pin num="32" name="NC" type="passive"/>
+        <pin num="33" name="IO21" type="output"/>
+        <pin num="34" name="RX0" type="input"/>
+        <pin num="35" name="TX0" type="output"/>
+        <pin num="36" name="IO22" type="passive"/>
+        <pin num="37" name="IO23" type="passive"/>
+        <pin num="38" name="GND" type="passive"/>
+        <pin num="39" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="IC_U2">
+      <fields>
+        <field name="Reference">U2</field>
+        <field name="Value">MAX98357AETE+</field>
+        <field name="Footprint">T03:U2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="DIN" type="input"/>
+        <pin num="2" name="GAIN" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="SD_MODE" type="input"/>
+        <pin num="5" name="NC" type="passive"/>
+        <pin num="6" name="NC" type="passive"/>
+        <pin num="7" name="VDD" type="passive"/>
+        <pin num="8" name="VDD" type="passive"/>
+        <pin num="9" name="OUTP" type="output"/>
+        <pin num="10" name="OUTN" type="output"/>
+        <pin num="11" name="GND" type="passive"/>
+        <pin num="12" name="NC" type="passive"/>
+        <pin num="13" name="NC" type="passive"/>
+        <pin num="14" name="LRCLK" type="input"/>
+        <pin num="15" name="GND" type="passive"/>
+        <pin num="16" name="BCLK" type="input"/>
+        <pin num="17" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="IC_U3">
+      <fields>
+        <field name="Reference">U3</field>
+        <field name="Value">BQ24074RGTR</field>
+        <field name="Footprint">T03:U3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TS" type="passive"/>
+        <pin num="2" name="BAT" type="passive"/>
+        <pin num="3" name="BAT" type="passive"/>
+        <pin num="4" name="CE" type="passive"/>
+        <pin num="5" name="EN2" type="passive"/>
+        <pin num="6" name="EN1" type="passive"/>
+        <pin num="7" name="PG_N" type="open_collector"/>
+        <pin num="8" name="VSS" type="passive"/>
+        <pin num="9" name="CHG_N" type="open_collector"/>
+        <pin num="10" name="OUT" type="passive"/>
+        <pin num="11" name="OUT" type="passive"/>
+        <pin num="12" name="ILIM" type="passive"/>
+        <pin num="13" name="IN" type="passive"/>
+        <pin num="14" name="TMR" type="passive"/>
+        <pin num="15" name="ITERM" type="passive"/>
+        <pin num="16" name="ISET" type="passive"/>
+        <pin num="17" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="IC_U4">
+      <fields>
+        <field name="Reference">U4</field>
+        <field name="Value">AP2112K-3.3</field>
+        <field name="Footprint">T03:U4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="EN" type="passive"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="VOUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C1">
+      <fields>
+        <field name="Reference">C1</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">T03:C1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C10">
+      <fields>
+        <field name="Reference">C10</field>
+        <field name="Value">10u</field>
+        <field name="Footprint">T03:C10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C11">
+      <fields>
+        <field name="Reference">C11</field>
+        <field name="Value">10u</field>
+        <field name="Footprint">T03:C11</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C12">
+      <fields>
+        <field name="Reference">C12</field>
+        <field name="Value">22u</field>
+        <field name="Footprint">T03:C12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C13">
+      <fields>
+        <field name="Reference">C13</field>
+        <field name="Value">22u</field>
+        <field name="Footprint">T03:C13</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C14">
+      <fields>
+        <field name="Reference">C14</field>
+        <field name="Value">10n</field>
+        <field name="Footprint">T03:C14</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C15">
+      <fields>
+        <field name="Reference">C15</field>
+        <field name="Value">10n</field>
+        <field name="Footprint">T03:C15</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C16">
+      <fields>
+        <field name="Reference">C16</field>
+        <field name="Value">10n</field>
+        <field name="Footprint">T03:C16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C2">
+      <fields>
+        <field name="Reference">C2</field>
+        <field name="Value">10u</field>
+        <field name="Footprint">T03:C2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C3">
+      <fields>
+        <field name="Reference">C3</field>
+        <field name="Value">1u</field>
+        <field name="Footprint">T03:C3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C4">
+      <fields>
+        <field name="Reference">C4</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">T03:C4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C5">
+      <fields>
+        <field name="Reference">C5</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">T03:C5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C6">
+      <fields>
+        <field name="Reference">C6</field>
+        <field name="Value">10u</field>
+        <field name="Footprint">T03:C6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C7">
+      <fields>
+        <field name="Reference">C7</field>
+        <field name="Value">10u</field>
+        <field name="Footprint">T03:C7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C8">
+      <fields>
+        <field name="Reference">C8</field>
+        <field name="Value">10u</field>
+        <field name="Footprint">T03:C8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_C9">
+      <fields>
+        <field name="Reference">C9</field>
+        <field name="Value">4u7</field>
+        <field name="Footprint">T03:C9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_D1">
+      <fields>
+        <field name="Reference">D1</field>
+        <field name="Value">AMBER</field>
+        <field name="Footprint">T03:D1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_D2">
+      <fields>
+        <field name="Reference">D2</field>
+        <field name="Value">GREEN</field>
+        <field name="Footprint">T03:D2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_D3">
+      <fields>
+        <field name="Reference">D3</field>
+        <field name="Value">SMAJ5.0A</field>
+        <field name="Footprint">T03:D3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_F1">
+      <fields>
+        <field name="Reference">F1</field>
+        <field name="Value">PTC-750mA</field>
+        <field name="Footprint">T03:F1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_J3">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">ND65-4</field>
+        <field name="Footprint">T03:J3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R1">
+      <fields>
+        <field name="Reference">R1</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">T03:R1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R10">
+      <fields>
+        <field name="Reference">R10</field>
+        <field name="Value">2k</field>
+        <field name="Footprint">T03:R10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R11">
+      <fields>
+        <field name="Reference">R11</field>
+        <field name="Value">68k</field>
+        <field name="Footprint">T03:R11</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R12">
+      <fields>
+        <field name="Reference">R12</field>
+        <field name="Value">1k62</field>
+        <field name="Footprint">T03:R12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R13">
+      <fields>
+        <field name="Reference">R13</field>
+        <field name="Value">5k1</field>
+        <field name="Footprint">T03:R13</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R14">
+      <fields>
+        <field name="Reference">R14</field>
+        <field name="Value">5k1</field>
+        <field name="Footprint">T03:R14</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R15">
+      <fields>
+        <field name="Reference">R15</field>
+        <field name="Value">2k2</field>
+        <field name="Footprint">T03:R15</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R16">
+      <fields>
+        <field name="Reference">R16</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">T03:R16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R17">
+      <fields>
+        <field name="Reference">R17</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">T03:R17</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R18">
+      <fields>
+        <field name="Reference">R18</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">T03:R18</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R19">
+      <fields>
+        <field name="Reference">R19</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">T03:R19</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R2">
+      <fields>
+        <field name="Reference">R2</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">T03:R2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R3">
+      <fields>
+        <field name="Reference">R3</field>
+        <field name="Value">100k</field>
+        <field name="Footprint">T03:R3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R4">
+      <fields>
+        <field name="Reference">R4</field>
+        <field name="Value">100k</field>
+        <field name="Footprint">T03:R4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R5">
+      <fields>
+        <field name="Reference">R5</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">T03:R5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R6">
+      <fields>
+        <field name="Reference">R6</field>
+        <field name="Value">22R</field>
+        <field name="Footprint">T03:R6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R7">
+      <fields>
+        <field name="Reference">R7</field>
+        <field name="Value">22R</field>
+        <field name="Footprint">T03:R7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R8">
+      <fields>
+        <field name="Reference">R8</field>
+        <field name="Value">22R</field>
+        <field name="Footprint">T03:R8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="T03" part="Pair_R9">
+      <fields>
+        <field name="Reference">R9</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">T03:R9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="T03">
+      <uri>/opt/vrz-sandbox/t03-03-joint/A/pcb/T03.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/AMP_EN" class="Default">
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="IO16" pintype="output"/>
+      <node ref="U2" pin="4" pinfunction="SD_MODE" pintype="input"/>
+    </net>
+    <net code="2" name="/BAT" class="Default">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="BAT" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="BAT" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="BAT" pintype="passive"/>
+    </net>
+    <net code="3" name="/BCK" class="Default">
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="IO19" pintype="output"/>
+    </net>
+    <net code="4" name="/BCLK" class="Default">
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U2" pin="16" pinfunction="BCLK" pintype="input"/>
+    </net>
+    <net code="5" name="/BOOT" class="Default">
+      <node ref="J4" pin="5" pinfunction="BOOT" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="IO0" pintype="passive"/>
+    </net>
+    <net code="6" name="/CC1" class="Default">
+      <node ref="J1" pin="2" pinfunction="CC1" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/CC2" class="Default">
+      <node ref="J1" pin="3" pinfunction="CC2" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="/CHG_N" class="Default">
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="U3" pin="9" pinfunction="CHG_N" pintype="open_collector"/>
+    </net>
+    <net code="9" name="/DIN" class="Default">
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="DIN" pintype="input"/>
+    </net>
+    <net code="10" name="/DOUT" class="Default">
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="IO18" pintype="output"/>
+    </net>
+    <net code="11" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="GND" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="SW1" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="SW2" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="SW2" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="SW3" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="SW3" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="GND" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="GND" pintype="passive"/>
+      <node ref="U1" pin="38" pinfunction="GND" pintype="passive"/>
+      <node ref="U1" pin="39" pinfunction="EP" pintype="passive"/>
+      <node ref="U2" pin="11" pinfunction="GND" pintype="passive"/>
+      <node ref="U2" pin="15" pinfunction="GND" pintype="passive"/>
+      <node ref="U2" pin="17" pinfunction="EP" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="U3" pin="17" pinfunction="EP" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="CE" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="EN2" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="VSS" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="GND" pintype="passive"/>
+    </net>
+    <net code="12" name="/ILIM" class="Default">
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="U3" pin="12" pinfunction="ILIM" pintype="passive"/>
+    </net>
+    <net code="13" name="/ISET" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U3" pin="16" pinfunction="ISET" pintype="passive"/>
+    </net>
+    <net code="14" name="/KEY_M" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="KEY_M" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="KEY_M" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="IO32" pintype="input"/>
+    </net>
+    <net code="15" name="/KEY_P" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="SW3" pin="1" pinfunction="KEY_P" pintype="passive"/>
+      <node ref="SW3" pin="2" pinfunction="KEY_P" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="IO33" pintype="input"/>
+    </net>
+    <net code="16" name="/KEY_PLAY" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="KEY_PLAY" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="KEY_PLAY" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="IO25" pintype="input"/>
+    </net>
+    <net code="17" name="/LED_A" class="Default">
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+    </net>
+    <net code="18" name="/LED_B" class="Default">
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+    </net>
+    <net code="19" name="/LRCLK" class="Default">
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="U2" pin="14" pinfunction="LRCLK" pintype="input"/>
+    </net>
+    <net code="20" name="/NTC" class="Default">
+      <node ref="J2" pin="2" pinfunction="NTC" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="TS" pintype="passive"/>
+    </net>
+    <net code="21" name="/PG_N" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="IO35" pintype="input"/>
+      <node ref="U3" pin="7" pinfunction="PG_N" pintype="open_collector"/>
+    </net>
+    <net code="22" name="/RAW5" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="RAW5" pintype="passive"/>
+    </net>
+    <net code="23" name="/RESET" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="RESET" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="24" name="/RX" class="Default">
+      <node ref="J4" pin="3" pinfunction="RX" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="RX0" pintype="input"/>
+    </net>
+    <net code="25" name="/SP_N" class="Default">
+      <node ref="J3" pin="1" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="OUTN" pintype="output"/>
+    </net>
+    <net code="26" name="/SP_P" class="Default">
+      <node ref="J3" pin="2" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="OUTP" pintype="output"/>
+    </net>
+    <net code="27" name="/STATUS" class="Default">
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="IO26" pintype="output"/>
+    </net>
+    <net code="28" name="/SYS" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="VDD" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="VDD" pintype="passive"/>
+      <node ref="U3" pin="10" pinfunction="OUT" pintype="passive"/>
+      <node ref="U3" pin="11" pinfunction="OUT" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="EN1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="VIN" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="EN" pintype="passive"/>
+    </net>
+    <net code="29" name="/TMR" class="Default">
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U3" pin="14" pinfunction="TMR" pintype="passive"/>
+    </net>
+    <net code="30" name="/TX" class="Default">
+      <node ref="J4" pin="2" pinfunction="TX" pintype="passive"/>
+      <node ref="U1" pin="35" pinfunction="TX0" pintype="output"/>
+    </net>
+    <net code="31" name="/USB5" class="Default">
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="U3" pin="13" pinfunction="IN" pintype="passive"/>
+    </net>
+    <net code="32" name="/V33" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="J4" pin="6" pinfunction="V33" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="3V3" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="VOUT" pintype="power_out"/>
+    </net>
+    <net code="33" name="/VBAT_ADC" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="IO34" pintype="input"/>
+    </net>
+    <net code="34" name="/WS" class="Default">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="IO21" pintype="output"/>
+    </net>
+    <net code="35" name="unconnected-(U1-IO2-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="IO2" pintype="passive+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(U1-IO4-Pad26)" class="Default">
+      <node ref="U1" pin="26" pinfunction="IO4" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(U1-IO5-Pad29)" class="Default">
+      <node ref="U1" pin="29" pinfunction="IO5" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(U1-IO12-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="IO12" pintype="passive+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(U1-IO13-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="IO13" pintype="passive+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(U1-IO14-Pad13)" class="Default">
+      <node ref="U1" pin="13" pinfunction="IO14" pintype="passive+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(U1-IO15-Pad23)" class="Default">
+      <node ref="U1" pin="23" pinfunction="IO15" pintype="passive+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(U1-IO17-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="IO17" pintype="passive+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(U1-IO22-Pad36)" class="Default">
+      <node ref="U1" pin="36" pinfunction="IO22" pintype="passive+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(U1-IO23-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="IO23" pintype="passive+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(U1-IO27-Pad12)" class="Default">
+      <node ref="U1" pin="12" pinfunction="IO27" pintype="passive+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(U1-NC-Pad17)" class="Default">
+      <node ref="U1" pin="17" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(U1-NC-Pad18)" class="Default">
+      <node ref="U1" pin="18" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U1-NC-Pad19)" class="Default">
+      <node ref="U1" pin="19" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U1-NC-Pad20)" class="Default">
+      <node ref="U1" pin="20" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U1-NC-Pad21)" class="Default">
+      <node ref="U1" pin="21" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U1-NC-Pad22)" class="Default">
+      <node ref="U1" pin="22" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(U1-NC-Pad32)" class="Default">
+      <node ref="U1" pin="32" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(U1-VN-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="VN" pintype="passive+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U1-VP-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="VP" pintype="passive+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U2-GAIN-Pad2)" class="Default">
+      <node ref="U2" pin="2" pinfunction="GAIN" pintype="passive+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(U2-NC-Pad5)" class="Default">
+      <node ref="U2" pin="5" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(U2-NC-Pad6)" class="Default">
+      <node ref="U2" pin="6" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(U2-NC-Pad12)" class="Default">
+      <node ref="U2" pin="12" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(U2-NC-Pad13)" class="Default">
+      <node ref="U2" pin="13" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U3-ITERM-Pad15)" class="Default">
+      <node ref="U3" pin="15" pinfunction="ITERM" pintype="passive+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U4-NC-Pad4)" class="Default">
+      <node ref="U4" pin="4" pinfunction="NC" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

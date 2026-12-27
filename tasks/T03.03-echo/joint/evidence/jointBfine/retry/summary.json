@@ -1,0 +1,88 @@
+{
+  "case": "retry",
+  "pass_diagnostic": true,
+  "checks": {
+    "window180": true,
+    "window2120": true,
+    "window2370": true,
+    "timeout": true
+  },
+  "windows": [
+    {
+      "ms": [
+        180,
+        240
+      ],
+      "Hz": 0,
+      "Vrms": 0.0,
+      "Irms": 0.0,
+      "velocity_rms": 0.0,
+      "ratio": null,
+      "ok": true
+    },
+    {
+      "ms": [
+        2120,
+        2220
+      ],
+      "Hz": 0,
+      "Vrms": 0.0,
+      "Irms": 0.0,
+      "velocity_rms": 0.0,
+      "ratio": null,
+      "ok": true
+    },
+    {
+      "ms": [
+        2370,
+        2450
+      ],
+      "Hz": 500,
+      "Vrms": 0.32425600505093766,
+      "Irms": 0.08725489482869545,
+      "velocity_rms": 0.03156178430183823,
+      "ratio": 30034990628.2538,
+      "ok": true
+    }
+  ],
+  "iterations": [
+    {
+      "edges_ms": [
+        2334
+      ],
+      "delta_A": 0.009331526791235181,
+      "min_cell_V": 3.88170099,
+      "min_sampled_mV": 3882
+    },
+    {
+      "edges_ms": [
+        2334
+      ],
+      "delta_A": 5.379385568063388e-06,
+      "min_cell_V": 3.880216400944,
+      "min_sampled_mV": 3880
+    }
+  ],
+  "peak_mm": 0.04563027229691061,
+  "peak_A": 0.131305848,
+  "peak_V": 0.464714601,
+  "clipped_samples": 0,
+  "settled_after_amp_off_ms": [],
+  "cmds": [
+    [
+      93,
+      1
+    ],
+    [
+      2093,
+      -1
+    ],
+    [
+      2303,
+      1
+    ]
+  ],
+  "sample_count": 118560,
+  "active_ms": 136,
+  "dt_us": 4
+}

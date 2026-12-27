@@ -1,0 +1,14 @@
+<div class="box" id="scores">
+<div class="boardHead"><div><div class="cap">T03.03　/　SANDBOX EVALUATION</div><h2>整机评测 <span class="failPill">未通过</span></h2></div><a href="#traces" class="jumpTrace">查看 13 组联合仿真波形 ↓</a></div>
+<div class="scoreGrid"><div class="scoreLeft"><div class="subline">已验证得分 · 不是正式总分</div><strong id="earned"></strong> <small>分　/　满分 100</small><div id="totalBar" class="splitbar"></div><div id="legend" class="slegend"></div></div><div class="scoreList" id="dims"></div></div>
+<div class="jointAlert"><b>未通过的必测项：手机暂停后单击续播。</b>有暂停通知时，按键后音箱恢复播放；丢失通知时，同一按键却再次发送暂停。超时提示被回执清除的问题已修复。 <a class="jumpTrace" id="badJump" href="#traces">查看失败轨迹 →</a></div>
+<details id="breakdown"><summary>查看逐项评分 <span class="dimName" id="dimName"></span></summary><div class="detailsGrid" id="scoreItems"></div></details>
+<p class="ruleText">NL2Hardware 评测协议 v2 草案 · 修订 34 · 2026-12-26。按要求计分，未测项不折算。通过需满足总分 ≥ 80、每维 ≥ 60% 和全部必过项。静音、过渡和削顶阈值尚未校准，暂不出正式总分。复用硬件计入本机诊断，不作为新设计或独立 Agent 成绩。 <a href="#" id="scoreCsv">下载评分明细 CSV</a></p>
+</div>
+<div class="box" id="traces"><div class="boardHead"><div><div class="cap">REMOTE RUN　/　T03.03</div><h2>从按键到扬声器负载</h2></div><div class="runBadge">联合诊断 12 / 13　·　控制核心 50 / 50</div></div>
+<div class="subline">远端沙盒记录回放，非浏览器实时求解。上方三维面板运行同版控制核心；下方曲线来自 ESP32 应用主机回放与 ngspice 迭代。</div>
+<div id="traceControls"><select aria-label="选择联合仿真工况" id="casePick"></select><div id="traceActions"><button id="tracePlay">播放轨迹</button><button id="traceCsv">导出波形 CSV</button></div></div>
+<div class="boardHead"><b id="traceTitle"></b><span id="traceState"></span></div><p id="caseNote"></p>
+<canvas id="jointPlot" aria-label="每毫秒电池分压还原值、功放使能和音圈电流"></canvas><input aria-label="仿真时刻" type="range" id="jointSeek" min="0" step="1"><div id="traceRead"></div>
+<p class="scopeNote">模型边界：键帽按规定行程运动，手机、蓝牙栈、USB 有效位由夹具模拟；负载采用等效电声模型。ADC 曲线为分压值还原的电池电压，固件每 20 ms 采样一次。电流为 1 ms 有效值。13 组工况独立于 50 个控制场景，均为开发验证，不是样机实测。</p>
+</div>

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Byte-exact archived experiments: their manifests cover text files too.
+tasks/T03.03-echo/public/** -text
+tasks/T03.03-echo/reference/** -text
+tasks/T03.03-echo/joint/** -text

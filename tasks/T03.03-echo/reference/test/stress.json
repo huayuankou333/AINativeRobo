@@ -1,0 +1,72 @@
+[
+  {
+    "id": "G2-8",
+    "group": "日常播放",
+    "split": "stress",
+    "name": "连续曲目切换不误改音量",
+    "script": "b k next next next !song0 prev !song2 !musicB !v1"
+  },
+  {
+    "id": "G3-6",
+    "group": "跨端同步",
+    "split": "stress",
+    "name": "卡顿中主动暂停不被恢复覆盖",
+    "script": "b k stall k resume !mute !paused"
+  },
+  {
+    "id": "G4-6",
+    "group": "双人交接",
+    "split": "stress",
+    "name": "交接窗口内旧机回连",
+    "script": "a k swap a !none b !b k !musicB"
+  },
+  {
+    "id": "G5-7",
+    "group": "异常恢复",
+    "split": "stress",
+    "name": "超时后旧确认回流",
+    "script": "a late k wait:3000 !timeout !mute k !musicA"
+  },
+  {
+    "id": "G5-8",
+    "group": "异常恢复",
+    "split": "stress",
+    "name": "断连重连后同机过期帧",
+    "script": "a k off wait:1400 k oldFrame !musicA"
+  },
+  {
+    "id": "G6-7",
+    "group": "电源管理",
+    "split": "stress",
+    "name": "精确电压边界",
+    "script": "a k mv:3520 !musicA mv:3519 !low mv:3649 !low mv:3650 !mute k !musicA"
+  },
+  {
+    "id": "G7-5",
+    "group": "误操作与安全",
+    "split": "stress",
+    "name": "欠压时按住跨越恢复",
+    "script": "a low hold good release !mute k !musicA"
+  },
+  {
+    "id": "G8-2",
+    "group": "综合场景",
+    "split": "stress",
+    "name": "失联后第三方抢连",
+    "script": "b k off a !none wait:1600 !b !mute k !musicB"
+  },
+  {
+    "id": "G8-4",
+    "group": "综合场景",
+    "split": "stress",
+    "name": "交接叠加迟到的播放响应",
+    "script": "a late k swap b k wait:1600 !musicB foreign !musicB"
+  },
+  {
+    "id": "G8-5",
+    "group": "综合场景",
+    "split": "stress",
+    "name": "手机暂停、低电、插电与切换",
+    "script": "a k remotePause low plug k !musicA swap b k !musicB unplug !mute good !mute"
+  }
+]

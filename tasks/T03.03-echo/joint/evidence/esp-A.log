@@ -1,0 +1,90 @@
+Processing revA (platform: espressif32@6.10.0; board: esp32dev; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32dev.html
+PLATFORM: Espressif 32 (6.10.0) > Espressif ESP32 Dev Module
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 1.40501.0 (4.5.1) 
+ - toolchain-xtensa-esp32 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 33 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Preferences @ 2.0.0
+Building in release mode
+Compiling R:\work\t033joint\newbuildA\revA\src\main.cpp.o
+Building R:\work\t033joint\newbuildA\revA\bootloader.bin
+Generating partitions R:\work\t033joint\newbuildA\revA\partitions.bin
+Compiling R:\work\t033joint\newbuildA\revA\lib355\Preferences\Preferences.cpp.o
+esptool.py v4.5.1
+Creating esp32 image...
+Merged 1 ELF section
+Successfully created esp32 image.
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\Esp.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\FirmwareMSC.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\FunctionalInterrupt.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\HWCDC.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\HardwareSerial.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\IPAddress.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\IPv6Address.cpp.o
+Archiving R:\work\t033joint\newbuildA\revA\lib355\libPreferences.a
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\MD5Builder.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\Print.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\Stream.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\StreamString.cpp.o
+Indexing R:\work\t033joint\newbuildA\revA\lib355\libPreferences.a
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\Tone.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\USB.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\USBCDC.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\USBMSC.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\WMath.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\WString.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\base64.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\cbuf.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-adc.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-bt.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-cpu.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-dac.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-gpio.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-i2c-slave.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-i2c.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-ledc.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-matrix.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-misc.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-psram.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-rgb-led.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-rmt.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-sigmadelta.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-spi.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-time.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-timer.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-tinyusb.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-touch.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\esp32-hal-uart.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\firmware_msc_fat.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\libb64\cdecode.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\libb64\cencode.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\main.cpp.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\stdlib_noniso.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\wiring_pulse.c.o
+Compiling R:\work\t033joint\newbuildA\revA\FrameworkArduino\wiring_shift.c.o
+Archiving R:\work\t033joint\newbuildA\revA\libFrameworkArduino.a
+Indexing R:\work\t033joint\newbuildA\revA\libFrameworkArduino.a
+Linking R:\work\t033joint\newbuildA\revA\firmware.elf
+Retrieving maximum program size R:\work\t033joint\newbuildA\revA\firmware.elf
+Checking size R:\work\t033joint\newbuildA\revA\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]  12.0% (used 39472 bytes from 327680 bytes)
+Flash: [====      ]  35.0% (used 1101861 bytes from 3145728 bytes)
+Building R:\work\t033joint\newbuildA\revA\firmware.bin with action:
+  "$PYTHONEXE" "$OBJCOPY" --chip esp32 elf2image --flash_mode ${__get_board_flash_mode(__env__)} --flash_freq ${__get_board_f_image(__env__)} --flash_size 4MB --elf-sha256-offset 0xb0 -o $TARGET $SOURCES
+Building R:\work\t033joint\newbuildA\revA\firmware.bin
+esptool.py v4.5.1
+Creating esp32 image...
+Merged 27 ELF sections
+Successfully created esp32 image.
+========================= [SUCCESS] Took 26.82 seconds =========================

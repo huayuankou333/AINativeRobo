@@ -1,0 +1,21 @@
+T03A: small signal test from BTL differential port at 1.00 Vrms, no chip macromodel
+Vport port 0 ac 1
+Rboard port loom 0.0329814509300185
+Rwire loom drv 0.015130000000000001
+Rseries drv e .16
+Ve e r 0
+Re r l 3.5
+Le l k .44m
+Hback k 0 Vm 2.68
+Hforce f 0 Ve 2.68
+Vm f m 0
+Lm m c .0025
+Cm c d 0.000708416566689559
+Rm d 0 0.2528530058419843
+.control
+set wr_singlescale
+ac lin 971 30 1000
+wrdata ac.dat v(drv) i(Ve) i(Vm)
+quit
+.endc
+.end
