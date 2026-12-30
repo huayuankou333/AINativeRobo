@@ -1,5 +1,9 @@
 # 题目准入与审核
 
+> **NL2Product v0.1 讨论稿**　[整体协议](protocol/v0.1/README.md) · [验收细则](protocol/v0.1/authoring.md) · [开题卡](protocol/v0.1/start-card.md) · [双案例复核](protocol/v0.1/pilots.md) · [共用评分器](scoring/README.md)
+>
+> 新题先用开题卡划定设计责任和验收方法，再填写准入记录。下方保留原有审核入口；旧版本按冻结时的规则判定。
+
 [项目首页](https://github.com/huayuankou333/AINativeRobo/tree/main) · [开发题库](https://github.com/huayuankou333/AINativeRobo/tree/tasks) · [完整细则](admission.md) · [单题准入记录模板](单题准入记录模板.md) · [工业设计 ID-01](ID-01/README.md)
 
 **准入审的是题，评测审的是答卷。** 例如音箱在暂停通知丢失时无法判断用户意图，出题方要先证明任务要求可以从允许的观测量中判定。仅仅发现某份实现失败，不等于这道题已经适合拿来比较模型。
