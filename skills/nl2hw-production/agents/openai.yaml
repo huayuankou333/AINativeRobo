@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 13 样机、制造与检验交接"
+  short_description: "把已验证设计转交试制、装配、烧录、工装测试及量产评审，区分虚拟与实物证据"
+  default_prompt: "用 $nl2hw-production 将冻结工程整理为可追溯的试制与检验包，列出仍需实测的风险。"

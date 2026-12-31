@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 11 整机适配与联合仿真"
+  short_description: "把原生 CAD、PCB、线束、目标固件和物理模型自动绑定到同一台架并验证因果"
+  default_prompt: "用 $nl2hw-integration 重建提交的实体和电连接，接入同一仿真时轴并复核一条完整闭环。"

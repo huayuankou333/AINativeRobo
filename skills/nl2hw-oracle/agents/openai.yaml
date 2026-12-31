@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 14 参考解、替代解与留出"
+  short_description: "整机基准的参考解研发、双方案适配、负对照和独立留出，不普通产品交付或参试解题"
+  default_prompt: "用 $nl2hw-oracle 在允许输入下验证两套独立整机工程，检查替代解、负对照与留出。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 07 执行器、传感器与物理模型"
+  short_description: "为机电负载、环境和传感器建模，标定物理边界与独立测量基准"
+  default_prompt: "用 $nl2hw-plant 建立负载与传感器的可执行模型，指出哪些量能用于定量验收。"

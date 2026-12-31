@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 08 虚拟 MCU 与外设"
+  short_description: "验证目标 MCU、虚拟板和外设仿真能否从复位执行目标程序并产生真实事务"
+  default_prompt: "用 $nl2hw-mcu 核实目标 MCU 的启动和外设闭环，按实际证据报告支持层级。"

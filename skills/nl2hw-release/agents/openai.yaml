@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 15 公开包、盲测与发布审核"
+  short_description: "基准题交付前的可见性审查、镜像隔离、独立盲测统计与版本发布审核"
+  default_prompt: "用 $nl2hw-release 审查公开包、作答隔离和盲测统计，明确哪些条件仍未签核。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 05 电路、电源与 PCB"
+  short_description: "设计原理图、供电保护、引脚和实布 PCB，核验实际铜连接与负载余量"
+  default_prompt: "用 $nl2hw-pcb 从原理图到铜层核对供电、引脚及回路，并交付板级接口。"

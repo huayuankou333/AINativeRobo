@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 16 维护、返修与版本迭代"
+  short_description: "机电产品现场反馈、返修归因、版本变更和下游回归，保留原始证据与回滚路径"
+  default_prompt: "用 $nl2hw-feedback 定位首个失败接口，生成最小返修与下游回归计划，保留原版本。"

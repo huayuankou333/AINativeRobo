@@ -1,5 +1,8 @@
 # NL2Product v0.1｜出题与验收细则
 
+[研发阶段与分工](../../skills/README.md) · [整机适配](../../skills/nl2hw-integration/SKILL.md) · [独立验收](../../skills/nl2hw-verification/SKILL.md) · [发布前审查](../../skills/nl2hw-release/SKILL.md)
+
+
 [协议摘要](README.md) · [开题卡](start-card.md) · [双案例复核](pilots.md) · [单题准入记录](../../单题准入记录模板.md) · [ID-01](../../ID-01/README.md) · [评分与统计](../../scoring/README.md)
 
 **首批试点讨论稿，供产品负责人、环境开发和独立复核人使用。** 先定任务的真实目标，再定 Agent 可用资源、要负责的设计决策、能观察的证据和通过门槛。概念图、开发台架、受控集成和开放整机要分开报告。下面的数字属于项目建议，不追溯更改任何历史试次。

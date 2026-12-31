@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 04 工业设计、结构与运动"
+  short_description: "开发可编辑的机电产品 CAD、工业设计与机构，验证装配、运动和维护空间"
+  default_prompt: "用 $nl2hw-mechanical 检查装配、运动、检修与工业设计证据，并给出可复验的改型。"

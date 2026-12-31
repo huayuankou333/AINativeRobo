@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 12 试验设计与独立验收"
+  short_description: "设计独立夹具和可执行判据，检查刺激、时间窗口、数值精度、误判与逐项评分"
+  default_prompt: "用 $nl2hw-verification 为整机测试冻结可执行判据，用故障和无效刺激验证裁判本身。"

@@ -1,5 +1,8 @@
 # 题目准入与审核
 
+**按阶段开发**　[机电产品全流程 Skills](skills/README.md) · [总入口](skills/nl2hardware-builder/SKILL.md) · [交接与回归示例](skills/HANDOFF.md) · [三方合并与旧包迁移](skills/MERGE.md)
+
+
 > **NL2Product v0.1 讨论稿**　[整体协议](protocol/v0.1/README.md) · [验收细则](protocol/v0.1/authoring.md) · [开题卡](protocol/v0.1/start-card.md) · [双案例复核](protocol/v0.1/pilots.md) · [共用评分器](scoring/README.md)
 >
 > 新题先用开题卡划定设计责任和验收方法，再填写准入记录。下方保留原有审核入口；旧版本按冻结时的规则判定。

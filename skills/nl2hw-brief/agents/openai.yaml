@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 01 产品定义与需求"
+  short_description: "把机电产品想法、标准或检测报告转成可观测的任务书和验收矩阵"
+  default_prompt: "用 $nl2hw-brief 将产品描述整理成有独立测点的开题卡，指出不可判定的要求。"

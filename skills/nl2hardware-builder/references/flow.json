@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "brief",
+      "skill": "nl2hw-brief",
+      "title": "产品定义与需求",
+      "needs": [],
+      "output": "需求矩阵与责任表"
+    },
+    {
+      "id": "system",
+      "skill": "nl2hw-system",
+      "title": "架构、预算与接口",
+      "needs": [
+        "brief"
+      ],
+      "output": "接口表和最难闭环试验卡"
+    },
+    {
+      "id": "parts",
+      "skill": "nl2hw-parts",
+      "title": "器件库与选型",
+      "needs": [
+        "system"
+      ],
+      "output": "锁版器件卡和资源索引"
+    },
+    {
+      "id": "mechanical",
+      "skill": "nl2hw-mechanical",
+      "title": "工业设计、结构与运动",
+      "needs": [
+        "parts"
+      ],
+      "output": "参数化装配、STEP 和接口量规"
+    },
+    {
+      "id": "pcb",
+      "skill": "nl2hw-pcb",
+      "title": "电路、电源与 PCB",
+      "needs": [
+        "parts"
+      ],
+      "output": "原理图、PCB、实连网和制造层"
+    },
+    {
+      "id": "harness",
+      "skill": "nl2hw-harness",
+      "title": "互连、线束与装配",
+      "needs": [
+        "mechanical",
+        "pcb"
+      ],
+      "output": "逐线表、路径与回路证据"
+    },
+    {
+      "id": "plant",
+      "skill": "nl2hw-plant",
+      "title": "执行器、传感器与物理模型",
+      "needs": [
+        "parts"
+      ],
+      "output": "带适用域的模型卡和校准记录"
+    },
+    {
+      "id": "mcu",
+      "skill": "nl2hw-mcu",
+      "title": "虚拟 MCU 与外设",
+      "needs": [
+        "parts"
+      ],
+      "output": "平台锁及固件探针轨迹"
+    },
+    {
+      "id": "interaction",
+      "skill": "nl2hw-interaction",
+      "title": "产品交互与任务交接",
+      "needs": [
+        "system"
+      ],
+      "output": "交互契约与可重放事件序列"
+    },
+    {
+      "id": "firmware",
+      "skill": "nl2hw-firmware",
+      "title": "固件、驱动与控制",
+      "needs": [
+        "pcb",
+        "mcu",
+        "plant",
+        "interaction"
+      ],
+      "output": "固件源码、镜像、映射与时序记录"
+    },
+    {
+      "id": "integration",
+      "skill": "nl2hw-integration",
+      "title": "整机适配与联合仿真",
+      "needs": [
+        "harness",
+        "firmware",
+        "interaction"
+      ],
+      "output": "自动绑定记录和同步闭环轨迹"
+    },
+    {
+      "id": "verification",
+      "skill": "nl2hw-verification",
+      "title": "试验设计与独立验收",
+      "needs": [
+        "integration"
+      ],
+      "output": "冻结试验清单、裁判和回归结果"
+    },
+    {
+      "id": "production",
+      "skill": "nl2hw-production",
+      "title": "样机、制造与检验交接",
+      "needs": [
+        "verification"
+      ],
+      "output": "受控制造清单、首件检查与试产记录"
+    },
+    {
+      "id": "oracle",
+      "skill": "nl2hw-oracle",
+      "title": "参考解、替代解与留出",
+      "needs": [
+        "verification"
+      ],
+      "output": "两套可重建正例、干预和留出证据"
+    },
+    {
+      "id": "release",
+      "skill": "nl2hw-release",
+      "title": "公开包、盲测与发布审核",
+      "needs": [
+        "oracle"
+      ],
+      "output": "公开清单、隔离复跑和分母报告"
+    },
+    {
+      "id": "feedback",
+      "skill": "nl2hw-feedback",
+      "title": "维护、返修与版本迭代",
+      "needs": [
+        "production"
+      ],
+      "output": "变更单、验证差异与回滚记录"
+    }
+  ],
+  "routes": {
+    "product": "production",
+    "benchmark": "release",
+    "maintenance": "feedback"
+  }
+}

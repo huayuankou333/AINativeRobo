@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · 06 互连、线束与装配"
+  short_description: "把板外端子、三维路径与真实回路对应起来，校核线束装配和运动余量"
+  default_prompt: "用 $nl2hw-harness 从装配和板端针位生成逐线表，检查运动极限和负载回流。"
