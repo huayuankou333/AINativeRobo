@@ -93,6 +93,8 @@ def main():
     else:
         for node in result:
             print(f"{node['skill']:<24} {node['title']} → {node['output']}")
+            if node.get("r1"):
+                print("  R1 | " + node["r1"])
 
 
 if __name__ == "__main__":

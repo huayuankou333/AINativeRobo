@@ -6,6 +6,7 @@ import importlib.util
 import hashlib
 import json
 import platform
+import realism
 import shutil
 import sys
 from pathlib import Path
@@ -171,6 +172,8 @@ def init(root, product):
     save(root / "reports/adapter.json", dict(
         library_test="", cad_difference="", pcb_difference="", designs=designs, trials=trials))
     save(root / "reports/verification.json", verification_template())
+    for design in ("product", "reference", "alternative"):
+        save(root / f"reports/realism-{design}.json", realism.template())
     print(root / "task.json")
 
 def rows(d, key):
@@ -345,7 +348,8 @@ def audit(root,d):
     require(src,"empty source index")
     m=d["mcu"]
     level=m["level"]
-    require(level in ("target","na"),"execution incomplete: "+str(level))
+    for design in ("reference", "alternative"):
+        issues.extend(realism.check(root, d, design, read))
     filled(m,"note","mcu")
     if level=="target":
         filled(m,"target responsibilities","mcu")
@@ -439,7 +443,7 @@ def audit(root,d):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action",choices=("init","probe","catalog","public-files","audit"))
+    parser.add_argument("action",choices=("init","probe","catalog","public-files","realism","audit"))
     parser.add_argument("directory",type=Path)
     parser.add_argument("--product",default="")
     args=parser.parse_args()
@@ -451,6 +455,11 @@ def main():
         print(json.dumps(public_inventory(root), ensure_ascii=False, indent=2))
         return 0
     d=read(root / "task.json")
+    if args.action == "realism":
+        issues = realism.check(root, d, "product", read)
+        print(json.dumps(dict(status="INCOMPLETE" if issues else "REVIEW_REQUIRED",
+                              issues=issues), ensure_ascii=False, indent=2))
+        return int(bool(issues))
     if args.action=="probe":
         info=dict(platform=platform.platform(),python=platform.python_version(),paths={k:shutil.which(k) for k in TOOLS})
         info["libraries"]={k:ctypes.util.find_library(k) for k in ("ngspice","gmsh","mujoco")}

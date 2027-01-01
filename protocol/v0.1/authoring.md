@@ -1,5 +1,7 @@
 # NL2Product v0.1｜出题与验收细则
 
+**新自主整机一律执行 [R1 真实性门槛](../../skills/nl2hardware-builder/references/realism.md)。** 控制决策由仿真 MCU 上从复位运行的裸机 ARM 固件作出。全部实装硬件有对应模型，运动件有真实支撑与传动；控制行为来自固件、硬件与物理环境的双向作用。产品外观从同一装配生成。主机代控、Mock 编排、回放、悬空机构或只交碰撞几何均不得通过。
+
 [研发阶段与分工](../../skills/README.md) · [整机适配](../../skills/nl2hw-integration/SKILL.md) · [独立验收](../../skills/nl2hw-verification/SKILL.md) · [发布前审查](../../skills/nl2hw-release/SKILL.md)
 
 

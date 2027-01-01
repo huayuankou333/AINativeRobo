@@ -1,5 +1,7 @@
 # 合并记录与旧版迁移
 
+**R1 增量。** 在原合并版上扩展 `task.py`、`flow.py` 和[作者契约](nl2hardware-builder/references/contract.md)。旧档按冻结版本复现；升级在新副本中补全[真实性证据](nl2hardware-builder/references/realism.md)，缺项不自动继承。
+
 ## 三份输入
 
 | 输入 | 取舍 | 落位 |

@@ -1,11 +1,14 @@
 # task.py 题包契约
 
+新自主整机先执行 [R1 真实性门槛](realism.md)，与下列要求同时满足。执行层级仅描述事实，非裸机 ARM 或缺少逐件模型、实连传动与独立干预证据时不得签核。
+
 所有命令在有写权限的可信造题区运行。TASK 是新题目录，不能指向不可信提交。工具不会执行提交、评分、下载或调用仿真器。Agent 要自行完成这些工作，记录证据再检查。禁止用模拟成功日志填空。
 
-- `init DIR --product 名称` 创建空框架、task.json、reports/adapter.json 与 reports/verification.json 待填记录，目录已存在时拒绝覆盖。
+- `init DIR --product 名称` 创建空框架、task.json、reports/adapter.json、reports/verification.json 与三份 reports/realism-*.json 待填记录，目录已存在时拒绝覆盖。
 - `probe DIR` 更新 reports/inventory.json，仅检查宿主 PATH、部分共享库以及 Python 模块是否可定位，未执行导入或求解。容器内的版本与运行能力另做实测。
 - `catalog DIR` 从 parts 白名单导出并更新 public/catalog.json，只保留 id、name、kind、datasheet。完成参数来源、模型和许可审核后才能将该条 verified_for_release 改为 true。候选项单独保留在 evidence/，不要混入正式清单。datasheet 嵌套内容由作者审核。打包前逐文件检查公开目录，禁止符号链接、缓存、私有路径或答案。脚本只接受专用目录。
 - `public-files DIR` 只读，输出 public/ 下所有普通文件的相对路径、SHA-256、可执行标志及清单摘要。拒绝空目录树、符号链接和特殊文件。
+- `realism DIR` 只核产品档 R1；`audit DIR` 包含参考解和替代解两份 R1。
 - `audit DIR` 只读，打印 JSON。可重定向到 reports/check.json。退出码 0 表示 REVIEW_REQUIRED，非零表示结构未完成或输入有误。程序只核对记录关系、字段与文件存在性。人工或独立评测需重跑、核对原始日志和误差，方可准入。审计不执行被检查文件。
 
 ## 产物和统一入口
@@ -71,7 +74,7 @@
 
 - mcu.level 取 target、partial、host、na、unknown。target 的 proof 基础项填 boot、sensor_io、peripheral_output、closed_loop、disconnect、reset 六个日志路径。na 填 proof.na 的适用性证据路径。partial 或 host 交付独立明确的子题，整机记录保持 INCOMPLETE，不能虚升等级。
 - 造题侧新增证据见 closure.md。target 另填 mcu.responsibilities（提交方、SDK、模型各自实现的功能与限制）和 mcu.proof.transaction（合法及错误外设交互对照的日志路径）。checks.boundaries.replay 填判分边界回放证据路径，checks.numerics.invalid_run 填异常运行处置的证据路径。可复用能定位对应实验的原始日志。不要求做题者新增字段。旧档缺证据会列出具体缺口，保留历史成绩，补测后再评新版本。
-- mcu.driver_scope 独立于执行层级。solver 表示做题者自主编写并实际使用关键板级驱动，partial 表示只实现部分，provided 表示题方提供，unknown 表示未核验。含 MCU 的自主整机题须同时满足 target 和 solver。无 MCU 时按原有 na 规则处理。旧版只做控制算法的题保留原成绩，不能直接改标签。
+- mcu.driver_scope 独立于执行层级。solver 表示做题者自主编写并实际使用关键板级驱动，partial 表示只实现部分，provided 表示题方提供，unknown 表示未核验。含 MCU 的自主整机题须同时满足 target 和 solver。无 MCU 可记 na，仅作非 R1 专项。旧版只做控制算法的题保留原成绩，不能直接改标签。
 - target 另填 mcu.proof.driver_build（两套设计的提交源码、链接与实际镜像执行证据索引）和 mcu.proof.driver_equivalent（合法改脚同步调整驱动或等价实现通过的记录），均为非空证据文件的相对路径。mcu.driver_links 填已验证的驱动故障 links 条目 ID 数组，如 `["IMU_scale","PWM_channel"]`。每个适用的关键方向至少一个，单向产品注明依据。审计脚本核对归属声明、路径和引用，评审须复核原始内容、方向覆盖、故障因果及替代方案结果。
 - origin 取 standard、product、benchmark。coverage 取 direct、validated_approx、screen、physical_only、na、pending。除 direct 外写 note。validated_approx 增加 calibration 日志路径。直接和已校准近似均需关联通过的正式测试。其他状态不计入已验证覆盖。提前声明 required 布尔值，变更须有独立依据并保留原要求，禁止为过检查临时降低门槛。
 - tests 每条绑定一项要求。真实运行后记录 PASS 或具体失败状态。每条强制要求至少有一个成功检出且对应到 PASS 基线的单故障，observed 填与 expected 相同体系的原因码。每个关键连接记录一组基线、干预、恢复的证据路径。证据可为同一份分段日志，需便于定位。

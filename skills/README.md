@@ -1,5 +1,7 @@
 # NL2Hardware Skills · 机电产品开发与基准制作
 
+**新自主整机一律执行 [R1 真实性门槛](nl2hardware-builder/references/realism.md)。** 控制决策由仿真 MCU 上从复位运行的裸机 ARM 固件作出。全部实装硬件有对应模型，运动件有真实支撑与传动；控制行为来自固件、硬件与物理环境的双向作用。产品外观从同一装配生成。主机代控、Mock 编排、回放、悬空机构或只交碰撞几何均不得通过。
+
 [总入口](nl2hardware-builder/SKILL.md) · [三份来源与迁移](MERGE.md) · [交接与返修示例](HANDOFF.md) · [模块依赖表](nl2hardware-builder/references/flow.json)
 
 **一份产品需求，从哪里开始？** 只有想法时先用 `$nl2hw-research` 核对来源，再用 `$nl2hw-standards` 定测法、`$nl2hw-brief` 写任务书；已有工程时直接找负责变化的阶段。跨域或需要续做时用 `$nl2hardware-builder`。套件是研发操作说明和审查工具，不自带 CAD、仿真器、器件库或可直接通过的整机。
@@ -48,7 +50,7 @@ flowchart TD
 
 </details>
 
-**箭头是交接依赖，不是排期。** 先冻结可用输入和测法，尽早试最困难的物理链。机械和 PCB 要先共享孔位、端口与板框；固件可先用探针验证，正式证据必须再绑定真实工程。图中实线是必需输入，虚线是跨版本反馈，脚本只遍历实线。产品线不要求双参考解；基准线不要求真实生产。无 MCU、无独立线束等场景必须说明适用性，不凭空增加硬件。
+**箭头是交接依赖，不是排期。** 先冻结可用输入和测法，尽早试最困难的物理链。机械和 PCB 要先共享孔位、端口与板框；固件可先用探针验证，正式证据必须再绑定真实工程。图中实线是必需输入，虚线是跨版本反馈，脚本只遍历实线。产品线不要求双参考解；基准线不要求真实生产。无独立线束须说明适用性；无 MCU 只能按非 R1 专项交接。
 
 ## 选择一个阶段
 
@@ -106,7 +108,9 @@ python nl2hardware-builder/scripts/flow.py plan product
 python nl2hardware-builder/scripts/flow.py plan benchmark --json
 python nl2hardware-builder/scripts/flow.py plan harness --available mechanical --available pcb
 python nl2hardware-builder/scripts/flow.py impact pcb
-python -B tests/test_suite.py -v
+python nl2hardware-builder/scripts/task.py realism TASK  # 产品档
+python nl2hardware-builder/scripts/task.py audit TASK    # 基准档，含两套 R1
+python -B -m unittest discover -s tests -v
 ```
 
 调整阶段方法只改对应 `SKILL.md`，触发边界同步检查 `agents/openai.yaml`。调整交付物或依赖时，先改 `references/flow.json`，再更新上下游入口、此表和回归用例；改变验收口径则新增冻结版本，不能重判旧成绩。通用作者契约只在总入口下维护一份。技能版本由 Git 提交号定位；题包另记协议、工具锁和评测器版本。
