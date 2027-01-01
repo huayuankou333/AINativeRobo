@@ -71,10 +71,30 @@ class Suite(unittest.TestCase):
         )
         self.assertEqual(
             ids("plan", "harness", "--available", "pcb"),
-            ["brief", "system", "parts", "mechanical", "harness"],
+            ["research", "standards", "brief", "design-reference", "system", "parts", "mechanical", "harness"],
         )
         invoke("flow.py", "impact", "pcb", "--available", "firmware", success=False)
         invoke("flow.py", "plan", "missing-stage", success=False)
+
+    def test_evidence_before_design(self):
+        for route in ("product", "benchmark", "maintenance"):
+            plan = ids("plan", route)
+            self.assertEqual(plan[:3], ["research", "standards", "brief"])
+            self.assertLess(plan.index("design-reference"), plan.index("mechanical"))
+            self.assertEqual(len(plan), len(set(plan)))
+        self.assertEqual(ids("plan", "research"), ["research"])
+        self.assertNotIn("design-reference", ids("plan", "pcb"))
+
+    def test_visual_change_and_evidence_reuse(self):
+        impacted = set(ids("impact", "design-reference"))
+        self.assertTrue({"mechanical", "harness", "verification", "release"} <= impacted)
+        self.assertFalse({"pcb", "research", "firmware"} & impacted)
+        self.assertEqual(ids("plan", "mechanical", "--available", "parts"),
+                         ["research", "standards", "brief", "design-reference", "mechanical"])
+        self.assertEqual(ids("plan", "verification", "--available", "integration"),
+                         ["research", "standards", "verification"])
+        self.assertEqual(ids("plan", "design-reference", "--available", "brief"),
+                         ["design-reference"])
 
     def test_graph_rejects_cycles(self):
         graph = json.loads(flow.GRAPH.read_text("utf8"))

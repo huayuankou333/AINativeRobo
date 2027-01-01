@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · S 标准与测评依据"
+  short_description: "核对机电产品适用标准、原厂指标和第三方测评，将测试点转为可复现实验"
+  default_prompt: "用 $nl2hw-standards 核查这份候选任务的适用标准和测评来源，区分硬门槛、自定目标和待测项。"

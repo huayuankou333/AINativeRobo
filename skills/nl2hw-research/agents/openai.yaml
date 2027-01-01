@@ -1,0 +1,4 @@
+interface:
+  display_name: "NL2 · R 产品调研与任务书溯源"
+  short_description: "调研真实产品、竞品、招标文件和评价，区分原始任务书与反推需求"
+  default_prompt: "用 $nl2hw-research 从可核查资料中提炼候选需求，列出未证实假设和可现场演示的闭环。"

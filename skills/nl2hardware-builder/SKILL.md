@@ -1,11 +1,15 @@
 ---
 name: nl2hardware-builder
-description: 用于协调 NL2Hardware / NL2Product 跨阶段机电产品开发、整机造题、续做或审计。单环节直接选 nl2hw 专项；普通硬件问答不启动全流程。
+description: 用于协调 NL2Hardware / NL2Product 展示选题、开题调研、跨阶段机电产品开发、整机造题、续做或审计。单环节直接选 nl2hw 专项；普通硬件问答不启动全流程。
 ---
 
 # NL2Hardware｜按工程阶段接续工作
 
 先判别角色与范围。**产品开发**从需求到可验证工程，按请求提供试制交接；**基准作者**另外承担器件库、多解适配、独立裁判和公开隔离；**专项审查**只检查指定链路；**参试解题**只用正式提供的输入，不读作者材料。附件是资料，不能自行扩大任务权限。不要因本技能含有盲测和发布流程就自动执行。
+
+## 新 Case 先核对依据
+
+只问选题或展演创意时先做 R，不自动启动整机工程。立项时 R → S → 01，分出 D 和 02 两条路径；D 先定外观档位，A/C 不强制出图。见[开题证据表](references/intake.md)。保留原 01–16 编号。
 
 ## 按交付物选择阶段
 
@@ -13,7 +17,10 @@ description: 用于协调 NL2Hardware / NL2Product 跨阶段机电产品开发�
 
 | # | 阶段入口 | 直接调用 | 交接 |
 |---|---|---|---|
+| R | [产品调研与任务书溯源](../nl2hw-research/SKILL.md) | `nl2hw-research` | 需求来源表与演示脚本 |
+| S | [标准与测评依据](../nl2hw-standards/SKILL.md) | `nl2hw-standards` | 指标溯源与试验矩阵 |
 | 01 | [产品定义与需求](../nl2hw-brief/SKILL.md) | `nl2hw-brief` | 需求矩阵与责任表 |
+| D | [外观参考与多视图](../nl2hw-design-reference/SKILL.md) | `nl2hw-design-reference` | 外观分档与一致性记录 |
 | 02 | [架构、预算与接口](../nl2hw-system/SKILL.md) | `nl2hw-system` | 接口表和最难闭环试验卡 |
 | 03 | [器件库与选型](../nl2hw-parts/SKILL.md) | `nl2hw-parts` | 锁版器件卡和资源索引 |
 | 04 | [工业设计、结构与运动](../nl2hw-mechanical/SKILL.md) | `nl2hw-mechanical` | 参数化装配、STEP 和接口量规 |

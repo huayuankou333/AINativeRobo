@@ -2,11 +2,39 @@
   "version": 1,
   "stages": [
     {
+      "id": "research",
+      "skill": "nl2hw-research",
+      "title": "产品调研与任务书溯源",
+      "needs": [],
+      "output": "需求来源表与演示脚本"
+    },
+    {
+      "id": "standards",
+      "skill": "nl2hw-standards",
+      "title": "标准与测评依据",
+      "needs": [
+        "research"
+      ],
+      "output": "指标溯源与试验矩阵"
+    },
+    {
       "id": "brief",
       "skill": "nl2hw-brief",
       "title": "产品定义与需求",
-      "needs": [],
+      "needs": [
+        "research",
+        "standards"
+      ],
       "output": "需求矩阵与责任表"
+    },
+    {
+      "id": "design-reference",
+      "skill": "nl2hw-design-reference",
+      "title": "外观参考与多视图",
+      "needs": [
+        "brief"
+      ],
+      "output": "外观分档与一致性记录"
     },
     {
       "id": "system",
@@ -31,7 +59,8 @@
       "skill": "nl2hw-mechanical",
       "title": "工业设计、结构与运动",
       "needs": [
-        "parts"
+        "parts",
+        "design-reference"
       ],
       "output": "参数化装配、STEP 和接口量规"
     },
@@ -109,7 +138,8 @@
       "skill": "nl2hw-verification",
       "title": "试验设计与独立验收",
       "needs": [
-        "integration"
+        "integration",
+        "standards"
       ],
       "output": "冻结试验清单、裁判和回归结果"
     },

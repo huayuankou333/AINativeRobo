@@ -2,18 +2,26 @@
 
 [总入口](nl2hardware-builder/SKILL.md) · [三份来源与迁移](MERGE.md) · [交接与返修示例](HANDOFF.md) · [模块依赖表](nl2hardware-builder/references/flow.json)
 
-**一份产品需求，从哪里开始？** 只有想法时用 `$nl2hw-brief`；已有工程时直接找负责变化的阶段。跨域或需要续做时用 `$nl2hardware-builder`。套件是研发操作说明和审查工具，不自带 CAD、仿真器、器件库或可直接通过的整机。
+**一份产品需求，从哪里开始？** 只有想法时先用 `$nl2hw-research` 核对来源，再用 `$nl2hw-standards` 定测法、`$nl2hw-brief` 写任务书；已有工程时直接找负责变化的阶段。跨域或需要续做时用 `$nl2hardware-builder`。套件是研发操作说明和审查工具，不自带 CAD、仿真器、器件库或可直接通过的整机。
+
+**新增 R / S / D**：原 01–16 编号不变。新 Case 先填[开题证据表](nl2hardware-builder/references/intake.md)。D 只在 B 档需要时出图；A/C 记录边界即可。已审材料可用 `--available` 复用，保留来源版本。
 
 ## 流程图
 
-![产品开发与基准交付的 16 个阶段](workflow.png)
+![产品开发与基准交付的 19 个阶段](workflow.png)
 
 <details>
 <summary>展开精确的交接依赖图</summary>
 
 ```mermaid
 flowchart TD
- A[01 产品定义] --> B[02 系统架构与接口]
+ R[R 产品调研] --> S[S 标准与测评]
+ R --> A[01 产品定义]
+ S --> A
+ A --> DR[D 外观参考分档]
+ DR --> D
+ S --> L
+ A --> B[02 系统架构与接口]
  B --> C[03 器件库与选型]
  B --> U[09 交互与任务交接]
  C --> D[04 工业设计与机械]
@@ -46,10 +54,13 @@ flowchart TD
 
 | # | 方法与交接 | 调用名 | 输入阶段 | 本阶段交付 |
 |---|---|---|---|---|
-| 01 | [产品定义与需求](nl2hw-brief/SKILL.md) | `$nl2hw-brief` | 用户需求 | 需求矩阵与责任表 |
+| R | [产品调研与任务书溯源](nl2hw-research/SKILL.md) | `$nl2hw-research` | 用户目标 | 需求来源表与演示脚本 |
+| S | [标准与测评依据](nl2hw-standards/SKILL.md) | `$nl2hw-standards` | research | 指标溯源与试验矩阵 |
+| 01 | [产品定义与需求](nl2hw-brief/SKILL.md) | `$nl2hw-brief` | research、standards | 需求矩阵与责任表 |
+| D | [外观参考与多视图](nl2hw-design-reference/SKILL.md) | `$nl2hw-design-reference` | brief | 外观分档与一致性记录 |
 | 02 | [架构、预算与接口](nl2hw-system/SKILL.md) | `$nl2hw-system` | brief | 接口表和最难闭环试验卡 |
 | 03 | [器件库与选型](nl2hw-parts/SKILL.md) | `$nl2hw-parts` | system | 锁版器件卡和资源索引 |
-| 04 | [工业设计、结构与运动](nl2hw-mechanical/SKILL.md) | `$nl2hw-mechanical` | parts | 参数化装配、STEP 和接口量规 |
+| 04 | [工业设计、结构与运动](nl2hw-mechanical/SKILL.md) | `$nl2hw-mechanical` | parts、design-reference | 参数化装配、STEP 和接口量规 |
 | 05 | [电路、电源与 PCB](nl2hw-pcb/SKILL.md) | `$nl2hw-pcb` | parts | 原理图、PCB、实连网和制造层 |
 | 06 | [互连、线束与装配](nl2hw-harness/SKILL.md) | `$nl2hw-harness` | mechanical, pcb | 逐线表、路径与回路证据 |
 | 07 | [执行器、传感器与物理模型](nl2hw-plant/SKILL.md) | `$nl2hw-plant` | parts | 带适用域的模型卡和校准记录 |
@@ -57,7 +68,7 @@ flowchart TD
 | 09 | [产品交互与任务交接](nl2hw-interaction/SKILL.md) | `$nl2hw-interaction` | system | 交互契约与可重放事件序列 |
 | 10 | [固件、驱动与控制](nl2hw-firmware/SKILL.md) | `$nl2hw-firmware` | pcb, mcu, plant, interaction | 固件源码、镜像、映射与时序记录 |
 | 11 | [整机适配与联合仿真](nl2hw-integration/SKILL.md) | `$nl2hw-integration` | harness, firmware, interaction | 自动绑定记录和同步闭环轨迹 |
-| 12 | [试验设计与独立验收](nl2hw-verification/SKILL.md) | `$nl2hw-verification` | integration | 冻结试验清单、裁判和回归结果 |
+| 12 | [试验设计与独立验收](nl2hw-verification/SKILL.md) | `$nl2hw-verification` | integration、standards | 冻结试验清单、裁判和回归结果 |
 | 13 | [样机、制造与检验交接](nl2hw-production/SKILL.md) | `$nl2hw-production` | verification | 受控制造清单、首件检查与试产记录 |
 | 14 | [参考解、替代解与留出](nl2hw-oracle/SKILL.md) | `$nl2hw-oracle` | verification | 两套可重建正例、干预和留出证据 |
 | 15 | [公开包、盲测与发布审核](nl2hw-release/SKILL.md) | `$nl2hw-release` | oracle | 公开清单、隔离复跑和分母报告 |
@@ -71,7 +82,7 @@ flowchart TD
 $base = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
 $dest = Join-Path $base 'skills'
 $dirs = @(Get-ChildItem -Directory -Filter 'nl2h*' | Where-Object { Test-Path (Join-Path $_.FullName 'SKILL.md') })
-if ($dirs.Count -ne 17) { throw '请检查技能目录是否完整' }
+if ($dirs.Count -ne 20) { throw '请检查技能目录是否完整' }
 foreach ($dir in $dirs) { if (Test-Path (Join-Path $dest $dir.Name)) { throw "已有 $($dir.Name)，先备份或合并" } }
 New-Item -ItemType Directory -Force $dest | Out-Null
 foreach ($dir in $dirs) { Copy-Item -LiteralPath $dir.FullName -Destination $dest -Recurse -ErrorAction Stop }
@@ -90,6 +101,7 @@ $nl2hw-verification 检查工况刺激是否真的到达负载，区分无效夹
 `flow.py` 和 `task.py` 只需 Python 标准库。下列命令仍从本目录运行。`plan` 按依赖输出最小阶段集合，`--available` 表示已有经复核的等价输入，可重复指定；`impact` 包括变化本身及所有传递下游，**不是自动执行或放行**。
 
 ```bash
+python nl2hardware-builder/scripts/flow.py plan design-reference
 python nl2hardware-builder/scripts/flow.py plan product
 python nl2hardware-builder/scripts/flow.py plan benchmark --json
 python nl2hardware-builder/scripts/flow.py plan harness --available mechanical --available pcb

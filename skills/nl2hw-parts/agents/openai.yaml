@@ -1,4 +1,4 @@
 interface:
   display_name: "NL2 · 03 器件库与选型"
-  short_description: "核对物料的型号、封装、机械安装、电气能力及模型证据并形成候选库或工程 BOM"
+  short_description: "核验原厂资料与封装模型，建立跨题公共器件库和按版本引用的本题清单"
   default_prompt: "用 $nl2hw-parts 核对候选器件的型号、对应焊盘和模型有效域，生成可追溯清单。"
