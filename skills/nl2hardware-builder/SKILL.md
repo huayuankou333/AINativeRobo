@@ -13,7 +13,7 @@ description: 用于协调 NL2Hardware / NL2Product 展示选题、开题调研�
 
 ## 新 Case 先核对依据
 
-只问选题或展演创意时先做 R，不自动启动整机工程。立项时 R → S → 01，分出 D 和 02 两条路径；D 先定外观档位，A/C 不强制出图。见[开题证据表](references/intake.md)。保留原 01–16 编号。
+只问选题或展演创意时先做 R，不自动启动整机工程。立项时 R → S → 01，分出 D 和 02 两条路径；D 先定外观档位。所有 Case 的外观参考只用检索并核实的同类产品实拍。智能体不得生成、绘制、改绘或补视角；找不到合格照片就留空，不用概念图替代。见[开题证据表](references/intake.md)。保留原 01–16 编号。
 
 ## 按交付物选择阶段
 
@@ -24,7 +24,7 @@ description: 用于协调 NL2Hardware / NL2Product 展示选题、开题调研�
 | R | [产品调研与任务书溯源](../nl2hw-research/SKILL.md) | `nl2hw-research` | 需求来源表与演示脚本 |
 | S | [标准与测评依据](../nl2hw-standards/SKILL.md) | `nl2hw-standards` | 指标溯源与试验矩阵 |
 | 01 | [产品定义与需求](../nl2hw-brief/SKILL.md) | `nl2hw-brief` | 需求矩阵与责任表 |
-| D | [外观参考与多视图](../nl2hw-design-reference/SKILL.md) | `nl2hw-design-reference` | 外观分档与一致性记录 |
+| D | [同类产品实拍检索](../nl2hw-design-reference/SKILL.md) | `nl2hw-design-reference` | 外观分档与实拍来源表 |
 | 02 | [架构、预算与接口](../nl2hw-system/SKILL.md) | `nl2hw-system` | 接口表和最难闭环试验卡 |
 | 03 | [器件库与选型](../nl2hw-parts/SKILL.md) | `nl2hw-parts` | 锁版器件卡和资源索引 |
 | 04 | [工业设计、结构与运动](../nl2hw-mechanical/SKILL.md) | `nl2hw-mechanical` | 参数化装配、STEP 和接口量规 |

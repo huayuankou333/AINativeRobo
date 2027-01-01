@@ -6,7 +6,7 @@
 
 **一份产品需求，从哪里开始？** 只有想法时先用 `$nl2hw-research` 核对来源，再用 `$nl2hw-standards` 定测法、`$nl2hw-brief` 写任务书；已有工程时直接找负责变化的阶段。跨域或需要续做时用 `$nl2hardware-builder`。套件是研发操作说明和审查工具，不自带 CAD、仿真器、器件库或可直接通过的整机。
 
-**新增 R / S / D**：原 01–16 编号不变。新 Case 先填[开题证据表](nl2hardware-builder/references/intake.md)。D 只在 B 档需要时出图；A/C 记录边界即可。已审材料可用 `--available` 复用，保留来源版本。
+**新增 R / S / D**：原 01–16 编号不变。新 Case 先填[开题证据表](nl2hardware-builder/references/intake.md)。所有 Case 的外观参考只用检索并核实的同类产品实拍。智能体不得生成、绘制、改绘或补视角；找不到合格照片就留空，不用概念图替代。D 负责查证，A/C 只登记边界。已审材料可用 `--available` 复用，保留来源版本。
 
 ## 流程图
 
@@ -20,7 +20,7 @@ flowchart TD
  R[R 产品调研] --> S[S 标准与测评]
  R --> A[01 产品定义]
  S --> A
- A --> DR[D 外观参考分档]
+ A --> DR[D 同类产品实拍检索]
  DR --> D
  S --> L
  A --> B[02 系统架构与接口]
@@ -59,7 +59,7 @@ flowchart TD
 | R | [产品调研与任务书溯源](nl2hw-research/SKILL.md) | `$nl2hw-research` | 用户目标 | 需求来源表与演示脚本 |
 | S | [标准与测评依据](nl2hw-standards/SKILL.md) | `$nl2hw-standards` | research | 指标溯源与试验矩阵 |
 | 01 | [产品定义与需求](nl2hw-brief/SKILL.md) | `$nl2hw-brief` | research、standards | 需求矩阵与责任表 |
-| D | [外观参考与多视图](nl2hw-design-reference/SKILL.md) | `$nl2hw-design-reference` | brief | 外观分档与一致性记录 |
+| D | [同类产品实拍检索](nl2hw-design-reference/SKILL.md) | `$nl2hw-design-reference` | brief | 外观分档与实拍来源表 |
 | 02 | [架构、预算与接口](nl2hw-system/SKILL.md) | `$nl2hw-system` | brief | 接口表和最难闭环试验卡 |
 | 03 | [器件库与选型](nl2hw-parts/SKILL.md) | `$nl2hw-parts` | system | 锁版器件卡和资源索引 |
 | 04 | [工业设计、结构与运动](nl2hw-mechanical/SKILL.md) | `$nl2hw-mechanical` | parts、design-reference | 参数化装配、STEP 和接口量规 |

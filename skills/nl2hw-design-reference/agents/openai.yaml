@@ -1,4 +1,4 @@
 interface:
-  display_name: "NL2 · D 外观参考与多视图"
-  short_description: "为机电产品选择外观输入档位，制作原创风格参考并核对多视图一致性"
-  default_prompt: "用 $nl2hw-design-reference 根据任务书选择外观输入档位，输出设计方向、参考图生成说明和多视图检查表。"
+  display_name: "NL2 · D 同类产品实拍检索"
+  short_description: "检索同类产品实拍，逐张核查厂商型号、原始出处、适用范围和转载许可"
+  default_prompt: "用 $nl2hw-design-reference 搜索真实同类产品照片，核实原图并提供链接和观察点；不生成或重绘参考图。"

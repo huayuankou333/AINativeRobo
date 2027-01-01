@@ -47,12 +47,19 @@
 
 把六项实测结果写入 reports/manifest.json。顶层用表中实验名作键，每项形如 `{"result":"REJECT_MISMATCH","log":"logs/manifest_only.json"}`，日志含原始诊断、证据和复跑入口。这里统一的是回归记录格式，做题者清单的具体字段由每道题独立定义。旧题补跑后再纳入新审计。`task.py audit` 检查题面文件名、交付物、正反例差异、记录与证据路径。具体 Schema 合法性、样例验真和工程比对均由造题 Agent 生成的校验器实际运行，不能仅凭审计结论认定通过。
 
+## 外观输入预审
+
+`task.json` 的 `appearance` 填 `mode`（A/B/C）和 `photos` 数组。A/C 不给外观参考，数组为空；B 每张实拍登记 `kind=product_photo`、`model`（品牌型号）、`source`（原始网页 URL）、`locator`（具体照片、页码或图号）、`verification`（实拍依据）、`rights`。在线调研仅引用原出处时用 `link_only`，不附文件。离线基准或附图时必须用 `redistributable`，填 `license`（授权证据索引）和 `file`（TASK 下以 public/ 开头的照片路径）。旧档升级需补录，不修改冻结成绩。
+
+`realism` 和 `audit` 只查声明与路径，不联网、不自动证明真实性或许可。发布前仍须按 [D 实拍检索](../../nl2hw-design-reference/SKILL.md) 逐张比对原图和公开材料，含正文内嵌图片。缺图不能默认为 A；C 仍只作集成专项。
+
 ## task.json 填写方式
 
 在初始化文件中增补下列字段。下方是格式片段，路径必须替换成真实证据。每个数组内 id 唯一，文件名相对 TASK，路径区分大小写。未证实字段保持空值或 pending，保留失败结果。source 是 sources.csv 的 source_id。
 
 ```json
 {
+  "appearance": {"mode":"A","photos":[]},
   "mcu": {"level":"host","driver_scope":"provided","target":"待验证的目标板","note":"只跑过控制回调","proof":{}},
   "parts": [
     {"id":"P1","name":"器件完整型号","kind":"sensor","verified_for_release":false,"source":"D1","datasheet":{"supply_V":[3.0,3.6]},"model":"verifier/models/P1.json","validation":"logs/P1.json"}

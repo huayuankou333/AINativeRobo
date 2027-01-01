@@ -6,6 +6,7 @@ import importlib.util
 import hashlib
 import json
 import platform
+from urllib.parse import urlsplit
 import realism
 import shutil
 import sys
@@ -165,6 +166,7 @@ def init(root, product):
                driver_scope="unknown", driver_links=[],
                proof={"transaction":"", "driver_build":"", "driver_equivalent":""})
     save(root / "task.json", dict(product=product, mcu=mcu,
+         appearance=dict(mode="pending", photos=[]),
          requirements=[], parts=[], tests=[], mutations=[], links=[], rebuilds=[], checks=checks))
     designs = {k: dict(status="pending", cad_source="", pcb_source="", binding="", result="")
                for k in ("reference", "alternative")}
@@ -200,8 +202,52 @@ def catalog(d):
         raise ValueError("empty parts")
     return result
 
+def appearance_issues(root, d, offline=False):
+    """Check the declared photo index only. Do not fetch URLs or infer authenticity."""
+    item = d.get("appearance")
+    if not isinstance(item, dict) or item.get("mode") not in ("A", "B", "C"):
+        return ["appearance: declare A/B/C before review"]
+    photos = item.get("photos")
+    if not isinstance(photos, list):
+        return ["appearance: photos must be a list"]
+    if item["mode"] != "B":
+        return ["appearance: references require mode B"] if photos else []
+    if not photos:
+        return ["appearance: missing real product photo"]
+    errors = []
+    for i, photo in enumerate(photos):
+        label = f"appearance.photos[{i}]: "
+        if not isinstance(photo, dict) or photo.get("kind") != "product_photo":
+            errors.append(label + "only real product photos allowed")
+            continue
+        for field in ("model", "locator", "verification", "rights"):
+            if not isinstance(photo.get(field), str) or not photo[field].strip():
+                errors.append(label + "missing " + field)
+        url = photo.get("source")
+        try:
+            parsed = urlsplit(url) if isinstance(url, str) else None
+            valid = parsed and parsed.scheme in ("http", "https") and parsed.hostname
+        except ValueError:
+            valid = False
+        if not valid:
+            errors.append(label + "missing original source URL")
+        rel = photo.get("file")
+        if not offline and not rel and photo.get("rights") == "link_only":
+            continue
+        if photo.get("rights") != "redistributable" or not str(photo.get("license") or "").strip():
+            errors.append(label + "missing redistribution evidence")
+        if not isinstance(rel, str) or not rel or Path(rel).anchor:
+            errors.append(label + "missing local photo")
+            continue
+        path = (root / rel).resolve()
+        if ((root / "public") not in path.parents or not path.is_file() or not path.stat().st_size
+                or path.suffix.lower() not in {".png", ".jpg", ".jpeg", ".webp", ".avif", ".tif", ".tiff"}):
+            errors.append(label + "invalid public photograph file")
+    return errors
+
+
 def audit(root,d):
-    issues = []
+    issues = appearance_issues(root, d, offline=True)
     def require(good, reason):
         if not good:
             issues.append(reason)
@@ -456,7 +502,7 @@ def main():
         return 0
     d=read(root / "task.json")
     if args.action == "realism":
-        issues = realism.check(root, d, "product", read)
+        issues = appearance_issues(root, d) + realism.check(root, d, "product", read)
         print(json.dumps(dict(status="INCOMPLETE" if issues else "REVIEW_REQUIRED",
                               issues=issues), ensure_ascii=False, indent=2))
         return int(bool(issues))

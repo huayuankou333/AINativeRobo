@@ -89,6 +89,28 @@ class Realism(unittest.TestCase):
         self.assertIn('unordered', self.check())
         self.assertIn('recovery out of tolerance', self.check())
 
+    def test_photo_sources_and_offline_rights(self):
+        record = dict(mode="B", photos=[])
+        data = dict(appearance=record)
+        self.assertTrue(task.appearance_issues(self.root, data))
+        photo = dict(kind="generated", model="fixture", source="https://example.org/test",
+                     locator="page 1", verification="test fixture", rights="link_only")
+        record["photos"].append(photo)
+        self.assertTrue(task.appearance_issues(self.root, data))
+        photo["kind"] = "product_photo"
+        self.assertFalse(task.appearance_issues(self.root, data))
+        self.assertTrue(task.appearance_issues(self.root, data, offline=True))
+        photo.update(file="public/test.jpg", rights="redistributable", license="test-index")
+        (self.root / "public").mkdir()
+        (self.root / photo["file"]).write_bytes(b"synthetic index test; not an image")
+        self.assertFalse(task.appearance_issues(self.root, data, offline=True))
+        photo["source"] = "local.png"
+        self.assertTrue(task.appearance_issues(self.root, data))
+        record["mode"] = "A"
+        self.assertTrue(task.appearance_issues(self.root, data))
+        record["photos"] = []
+        self.assertFalse(task.appearance_issues(self.root, data))
+
     def test_plan_and_skills_agree(self):
         for node in json.loads((HUB / 'references/flow.json').read_text('utf8'))['stages']:
             if node['id'] not in ('research', 'standards'):
