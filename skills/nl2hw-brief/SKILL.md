@@ -5,11 +5,13 @@ description: 用于把机电产品想法、标准或检测报告转成可观测�
 
 # 01｜产品定义与需求
 
-**[R1 整机必查](../nl2hardware-builder/references/realism.md)**　把整机与局部探针分开立项。任务书写明裸机 ARM、逐件仿真、真实装配、产品外观和独立干预测点，不得拿演示脚本定义设备输出。
+**[R1 整机必查](../nl2hardware-builder/references/realism.md)**　提交任务书草案与八项确认表，区分整机开发和局部探针。写明裸机 ARM、逐件仿真、真实装配、产品外观和独立干预测点，不得拿演示脚本定义设备输出。
 
 **从这里开始**：使用者原话、目标场景、现有资料及不可变约束。已有等价输入可直接使用；缺失时标明影响与假设，不自动扩大范围。仅使用当前角色获准的数据。
 
 读取 [R 的需求来源表](../nl2hw-research/SKILL.md) 和 [S 的试验矩阵](../nl2hw-standards/SKILL.md)。在任务书页首注明原件摘编、公开资料反推或项目自拟；逐条绑定来源与试验 ID。证据不足可起草，不冻结。将场景、操作边界和输入档位交给 [D](../nl2hw-design-reference/SKILL.md)。
+
+在[开题八项确认表](../nl2hardware-builder/references/intake.md)登记证据和未决项。01 起草，D、02 和 03 补证后再由产品与测量负责人明确开发范围；未核实的关键链路只做局部验证。
 
 ## 工作方法
 
@@ -21,4 +23,4 @@ description: 用于把机电产品想法、标准或检测报告转成可观测�
 
 构造两条允许观测相同、却被要求采取相反动作的历史。若无法区分，补合法观测或改需求，不能用隐藏真值要求产品猜测。
 
-交付 **需求矩阵与责任表**。附版本、输入摘要、复跑方法、观察值、未决项和受影响接口。局部工作只声明本阶段证据；需要继续时按[流程图](../nl2hardware-builder/references/flow.json)找直接下游。基准作者按需核对：[evidence](../nl2hardware-builder/references/evidence.md) · [disclosure](../nl2hardware-builder/references/disclosure.md)。
+交付 **任务书草案、八项确认表、需求矩阵与责任表**。附版本、输入摘要、复跑方法、观察值、未决项和受影响接口。局部工作只声明本阶段证据；需要继续时按[流程图](../nl2hardware-builder/references/flow.json)找直接下游。基准作者按需核对：[evidence](../nl2hardware-builder/references/evidence.md) · [disclosure](../nl2hardware-builder/references/disclosure.md)。

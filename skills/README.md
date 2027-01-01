@@ -58,7 +58,7 @@ flowchart TD
 |---|---|---|---|---|
 | R | [产品调研与任务书溯源](nl2hw-research/SKILL.md) | `$nl2hw-research` | 用户目标 | 需求来源表与演示脚本 |
 | S | [标准与测评依据](nl2hw-standards/SKILL.md) | `$nl2hw-standards` | research | 指标溯源与试验矩阵 |
-| 01 | [产品定义与需求](nl2hw-brief/SKILL.md) | `$nl2hw-brief` | research、standards | 需求矩阵与责任表 |
+| 01 | [产品定义与需求](nl2hw-brief/SKILL.md) | `$nl2hw-brief` | research、standards | 任务书草案、八项确认表、需求矩阵与责任表 |
 | D | [同类产品实拍检索](nl2hw-design-reference/SKILL.md) | `$nl2hw-design-reference` | brief | 外观分档与实拍来源表 |
 | 02 | [架构、预算与接口](nl2hw-system/SKILL.md) | `$nl2hw-system` | brief | 接口表和最难闭环试验卡 |
 | 03 | [器件库与选型](nl2hw-parts/SKILL.md) | `$nl2hw-parts` | system | 锁版器件卡和资源索引 |
