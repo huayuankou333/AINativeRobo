@@ -1,25 +1,25 @@
-# AINativeRobo · NL2Hardware
+# NL2Product · 产品案例库
 
-**给 Agent 一份产品需求，它能否设计出一台装得起来、接得通、用户会操作、出故障后还能恢复的产品？**
+**8 个产品领域，13 个案例。** 从产品需求出发，查看结构与控制设计，再看怎样检查整机。有仿真记录的案例单列初步分、工况通过率和整机结论；概念设计不计分。外观图不是样机照片，也不是盲测交付物。
 
-AINativeRobo 研究从自然语言需求到可交互机电产品的设计与评测。我们把一台产品作为一道题，让结构、电路、线束、固件和交互在同一套物理约束下工作。渲染图、单项编译成功或一次操作演示，都不能单独证明整机可用。
+## 浏览案例
 
-## 从哪里开始
+下载 [showcase 分支](https://github.com/huayuankou333/AINativeRobo/archive/refs/heads/showcase.zip) 并解压，双击 `index.html`。无需安装依赖。点击领域进入第一个案例，顶部可切换同领域的其他产品。使用 `/` 搜索，按 `Esc` 退出搜索或图片放大。中英文均可从卡片直接跳转到详情。
 
-| 分支 | 用途 | 入口 |
-| --- | --- | --- |
-| `main` | 项目介绍与导航 | 当前页面 |
-| [`task-admission`](https://github.com/huayuankou333/AINativeRobo/tree/task-admission) | 出题和审核：哪些题可以进入正式盲测 | [准入细则](https://github.com/huayuankou333/AINativeRobo/blob/task-admission/admission.md) · [工业设计要求](https://github.com/huayuankou333/AINativeRobo/tree/task-admission/ID-01) |
-| [`tasks`](https://github.com/huayuankou333/AINativeRobo/tree/tasks) | 开发中的题目、参考实现和验证记录 | [T03.03 · 双人共享便携蓝牙音箱](https://github.com/huayuankou333/AINativeRobo/tree/tasks/tasks/T03.03-echo) |
+| 领域 | 案例 |
+| --- | --- |
+| 家居与家电 | MORA 半自动咖啡机 · HALO 配重工作灯 |
+| 个人与户外电子 | ROAM 离线导航器 · ECHO 便携蓝牙音箱 · ARC 三轴相机稳定器 |
+| 具身机器人 | TALO 移动操作机器人 |
+| 科研仪器 | LUMA 光学检测台 · VENTO 桌面风洞 · FLEX 三点弯曲试验机 |
+| 工业装备 | KERN 桌面数控铣床 |
+| 车辆与交通 | SONA 电动多用途车 |
+| 动力系统 | AXON 民航涡扇发动机 |
+| 航空航天 | NOVA 民用运载火箭 |
 
-## 什么算做出了一台产品
+## 维护
 
-1. **能重建。** 从提交的可编辑 CAD、原理图与 PCB、逐线表、固件和物料清单出发，独立重建工程。明确哪些由题目提供，哪些由 Agent 设计。
-2. **能联动。** 沿同一条信号链检查操作、控制、电路和负载。例如按下播放键后，不只检查界面是否显示「播放」，还要看扬声器是否真的有电流，以及电池压降能否触发保护。
-3. **能验收。** 按产品定义正常、边界、异常恢复和重复使用场景，报告工程重建、CAD、PCB、线束、产品交互与整机功能六维证据。未验证项单列，仿真结论不代替实物实测。
-
-## 当前进度
-
-仓库处于开发验证阶段。首个收录案例 **T03.03** 在固定主板、外壳和线束上验证双手机交接、播放控制与故障恢复。它是交互与整机联调专项，不是从零完成的整机盲测题。题目是否符合准入条件，与某份实现是否通过验收，是两个不同的结论。
-
-开发内容请提交到对应分支，`main` 只维护这份介绍。开展盲测时仅交付该题声明的 Agent 输入，不能把整个仓库交给参试者。
+- `catalog.js` 中的 `domains` 定义领域顺序，`products` 中该领域的第一件产品作为封面。新增产品时提供中英文名称、需求、设计、验证方法，以及 `assets/<id>.webp` 与 `assets/<id>-detail.webp` 两张透明图。
+- `trials` 仅记录经过核对的历史摘要。ROAM 是一次受控架构独立试次，ECHO 是固定硬件联调，ARC 是事后开发复评。三者不是同一批独立盲测，不做横向排名。不要把私测场景、参考解、原始日志或凭证放进展示分支。
+- `index.html` 是静态站点入口；可将 `showcase` 根目录作为 Pages 来源，不需要服务器端重写。`#domains` 查看领域，`#cases` 查看所有案例，`?lang=en#domain/science/vento` 直达英文风洞页。
+- 产品图与内容复用本项目 [NJU-LINK 概念站](https://nju-link.github.io/AINativeRobo/?lang=zh) 的原创素材及历史演示。字体：[Manrope](assets/manrope.LICENSE.txt) 和 [Space Grotesk](assets/space.LICENSE.txt)。

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0d0e" />
+    <meta
+      name="description"
+      content="NL2Product 产品案例库。浏览八个领域的产品需求、整机设计与验证，区分概念设计和已有仿真记录。"
+    />
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <title>产品案例库 · NL2Product</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" /></symbol>
+      <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+      <symbol id="globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" />
+        <ellipse cx="12" cy="12" rx="4.5" ry="9.5" />
+        <path d="M2.5 12h19" />
+      </symbol>
+      <symbol id="grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="3" width="7" height="7" rx="1" />
+        <rect x="3" y="14" width="7" height="7" rx="1" />
+        <rect x="14" y="14" width="7" height="7" rx="1" />
+      </symbol>
+      <symbol id="stack" viewBox="0 0 24 24">
+        <path d="M2 7 12 2l10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5" />
+      </symbol>
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="7.5" />
+        <path d="m16 16 5 5" />
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5" /></symbol>
+      <symbol id="maximize" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M4 15v5h5m6 0h5v-5" /></symbol>
+      <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20" /></symbol>
+    </svg>
+    <header>
+      <div class="wrap topbar">
+        <a class="brand" href="#domains"><img src="assets/mark.svg" width="32" height="32" alt="" />NL2Product</a>
+        <nav id="nav">
+          <a data-project="top" data-en="Overview">项目概览</a>
+          <a aria-current="page" href="#domains" data-en="Case gallery">案例库</a>
+          <a data-project="process" data-en="Design process">设计过程</a>
+          <a data-project="vision" data-en="Acceptance">整机验收</a>
+        </nav>
+        <div class="language">
+          <svg aria-hidden="true"><use href="#globe" /></svg>
+          <button type="button" data-lang="zh" lang="zh-CN" aria-label="中文">中</button><span>/</span>
+          <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+        </div>
+        <a
+          class="github"
+          href="https://github.com/huayuankou333/AINativeRobo/tree/showcase"
+          target="_blank"
+          rel="noopener"
+          >GitHub <svg aria-hidden="true"><use href="#ne" /></svg
+        ></a>
+        <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="导航菜单">
+          <svg aria-hidden="true"><use href="#menu" /></svg>
+        </button>
+      </div>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <noscript>请开启 JavaScript 浏览案例库。 Please enable JavaScript to explore the gallery.</noscript>
+    </main>
+    <footer>
+      <div class="wrap bottom">
+        <span class="credit">NJU-LINK <span>/</span> NL2Product</span>
+        <button id="top">
+          <span data-en="Back to top">回到顶部</span><svg aria-hidden="true"><use href="#arrow" /></svg>
+        </button>
+      </div>
+    </footer>
+    <dialog id="finder" aria-labelledby="findLabel">
+      <div class="inputbar">
+        <svg aria-hidden="true"><use href="#search" /></svg>
+        <label class="sr" id="findLabel" for="query" data-en="Search cases">搜索案例</label>
+        <input id="query" type="search" autocomplete="off" autofocus />
+        <button data-close>
+          <svg aria-hidden="true"><use href="#close" /></svg>
+        </button>
+      </div>
+      <div id="results"></div>
+    </dialog>
+    <dialog id="zoom">
+      <button class="circle" data-close autofocus>
+        <svg aria-hidden="true"><use href="#close" /></svg></button
+      ><img alt="" />
+    </dialog>
+    <script src="catalog.js"></script>
+    <script src="wave.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
