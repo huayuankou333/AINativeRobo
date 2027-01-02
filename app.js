@@ -1,6 +1,7 @@
 // Hash navigation keeps every case linkable on GitHub Pages and in an offline copy.
 const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => [...document.querySelectorAll(selector)];
+const photoSrc = (path) => window.galleryImages?.[path] ?? path;
 const main = $('#main');
 const keys = Object.keys(domains);
 const byDomain = (key) => products.filter((item) => item.type === key);
@@ -29,7 +30,7 @@ function card(item, index, all) {
   return `<a class="card ${item.id}" href="${caseUrl(item)}" aria-label="${all ? itemLabel(item) : `${label} · ${countText}`}">
     <div class="index">${number(index + 1)}<i></i></div>
     <span class="meta ${all && trials[item.id] ? 'recorded' : ''}">${all ? typeLabel(item) : countText}</span>
-    <div class="art"><img src="assets/${item.id}.webp" alt="" draggable="false"></div>
+    <div class="art"><img src="${photoSrc(`assets/${item.id}.webp`)}" alt="" draggable="false"></div>
     <div class="caption"><div><h2>${label}</h2><p lang="${all ? lang : 'en'}">${detail}</p></div>${roundArrow}</div>
   </a>`;
 }
@@ -95,7 +96,7 @@ function casePage(item) {
   const tabs = siblings
     .map(
       (p) =>
-        `<a ${p === item ? 'aria-current="page"' : ''} href="${caseUrl(p)}"><img alt="" src="assets/${p.id}.webp"><span><strong>${code(p)}</strong>${t(p.name)}</span></a>`,
+        `<a ${p === item ? 'aria-current="page"' : ''} href="${caseUrl(p)}"><img alt="" src="${photoSrc(`assets/${p.id}.webp`)}"><span><strong>${code(p)}</strong>${t(p.name)}</span></a>`,
     )
     .join('');
   const steps = [
@@ -116,7 +117,7 @@ function casePage(item) {
     <div class="spread">
       <div class="stage">
         <div class="photo-tools"><span>${item.id === 'roam' ? text('概念图 · 非盲测提交', 'Concept · not the submission') : text('设计示意', 'Design illustration')}</span><button class="circle" id="expand" aria-haspopup="dialog" aria-label="${text('放大图片', 'Enlarge image')}">${icon('maximize')}</button></div>
-        <div class="photo"><img id="product" src="${photos[photoIndex][0]}" alt="${itemLabel(item)} · ${photos[photoIndex][1]}"></div>
+        <div class="photo"><img id="product" src="${photoSrc(photos[photoIndex][0])}" alt="${itemLabel(item)} · ${photos[photoIndex][1]}"></div>
         <div class="switch" aria-label="${text('切换视图', 'Select view')}" role="group">${photos.map((p, i) => `<button data-photo="${i}" aria-pressed="${i === photoIndex}">${p[1]}</button>`).join('')}</div>
       </div>
       <section class="info">
@@ -145,7 +146,7 @@ function search() {
     matches
       .map(
         (p) =>
-          `<a href="${caseUrl(p)}"><img alt="" src="assets/${p.id}.webp"><span><strong>${itemLabel(p)}</strong><small>${domainLabel(p.type)} · ${typeLabel(p)}</small></span>${icon('ne')}</a>`,
+          `<a href="${caseUrl(p)}"><img alt="" src="${photoSrc(`assets/${p.id}.webp`)}"><span><strong>${itemLabel(p)}</strong><small>${domainLabel(p.type)} · ${typeLabel(p)}</small></span>${icon('ne')}</a>`,
       )
       .join('') || `<p>${text('没有匹配的案例，请换一个关键词。', 'No matches. Try another keyword.')}</p>`;
   $('#results').scrollTop = 0;
@@ -175,7 +176,7 @@ function bindViews(item) {
     button.onclick = () => {
       photoIndex = Number(button.dataset.photo);
       for (const el of $$('[data-photo]')) el.setAttribute('aria-pressed', el === button);
-      image.src = photos[photoIndex][0];
+      image.src = photoSrc(photos[photoIndex][0]);
       image.alt = `${itemLabel(item)} · ${photos[photoIndex][1]}`;
     };
   $('#expand').onclick = image.onclick = () => {

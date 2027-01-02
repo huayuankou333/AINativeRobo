@@ -270,3 +270,6 @@ const trials = {
     ],
   },
 };
+
+// Shared with the offline and GitHub Markdown exporter.
+if (typeof module !== 'undefined') module.exports = { domains, products, trials };
