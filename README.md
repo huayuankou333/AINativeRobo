@@ -9,6 +9,7 @@ AINativeRobo 研究从自然语言需求到可交互机电产品的设计与评�
 | 分支 | 用途 | 入口 |
 | --- | --- | --- |
 | `main` | 项目介绍与导航 | 当前页面 |
+| [`showcase`](https://github.com/huayuankou333/AINativeRobo/tree/showcase#readme) | NL2Product 产品案例库 · 8 个领域，13 个案例 | [按领域浏览](https://github.com/huayuankou333/AINativeRobo/tree/showcase#readme) · [下载交互网页](https://github.com/huayuankou333/AINativeRobo/raw/refs/heads/showcase/gallery/NL2Product-Cases.html) |
 | [`task-admission`](https://github.com/huayuankou333/AINativeRobo/tree/task-admission) | 出题和审核：哪些题可以进入正式盲测 | [准入细则](https://github.com/huayuankou333/AINativeRobo/blob/task-admission/admission.md) · [工业设计要求](https://github.com/huayuankou333/AINativeRobo/tree/task-admission/ID-01) |
 | [`tasks`](https://github.com/huayuankou333/AINativeRobo/tree/tasks) | 开发中的题目、参考实现和验证记录 | [T03.03 · 双人共享便携蓝牙音箱](https://github.com/huayuankou333/AINativeRobo/tree/tasks/tasks/T03.03-echo) |
 
